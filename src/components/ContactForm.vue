@@ -14,7 +14,7 @@
               </div>
               <div>
                 <p class="info-label">Email</p>
-                <p class="info-value">helder@helderzx.website</p>
+                <p class="info-value">helder@helderzx.com</p>
               </div>
             </div>
 

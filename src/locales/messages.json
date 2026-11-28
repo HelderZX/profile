@@ -81,6 +81,12 @@
         "open": "Ver Projeto",
         "desc": "Uma aplicação web de meteorologia que permite consultar as condições climáticas atuais e previsões para qualquer cidade, com uma interface simples e intuitiva."
       },
+      "cafora": {
+        "title": "cá fora.",
+        "open": "Ver o site",
+        "desc1": "Guia cultural de Lisboa: a agenda da semana (concertos, exposições, teatro, cinema), mais de 1600 lugares no mapa e um planeador que monta o dia com horas e caminhos.",
+        "desc2": "Nuxt, Vue e Postgres num servidor próprio (Hetzner, Docker, Caddy), com entrada pela Google, emails, curadoria assistida por IA e o site todo em português e inglês."
+      },
       "wrapped": {
         "title": "WrappedZap",
         "open": "Ver Projeto",
@@ -181,6 +187,12 @@
         "open": "View Project",
         "desc": "A weather web app that allows you to check current weather conditions and forecasts for any city, with a simple and intuitive interface."
       },
+      "cafora": {
+        "title": "cá fora.",
+        "open": "Visit the site",
+        "desc1": "A cultural guide to Lisbon: the week's listings (concerts, exhibitions, theatre, cinema), over 1600 places on the map and a planner that builds your day with times and routes.",
+        "desc2": "Nuxt, Vue and Postgres on its own server (Hetzner, Docker, Caddy), with Google sign-in, email, AI-assisted curation and the whole site in Portuguese and English."
+      },
       "wrapped": {
         "title": "WrappedZap",
         "open": "View Project",
@@ -280,6 +292,12 @@
         "title": "Météo",
         "open": "Voir le Projet",
         "desc": "Une application web météo qui permet de consulter les conditions climatiques actuelles et les prévisions pour n'importe quelle ville, avec une interface simple et intuitive."
+      },
+      "cafora": {
+        "title": "cá fora.",
+        "open": "Voir le site",
+        "desc1": "Un guide culturel de Lisbonne : l'agenda de la semaine (concerts, expositions, théâtre, cinéma), plus de 1600 lieux sur la carte et un planificateur qui organise la journée avec horaires et trajets.",
+        "desc2": "Nuxt, Vue et Postgres sur son propre serveur (Hetzner, Docker, Caddy), avec connexion Google, e-mails, curation assistée par IA et tout le site en portugais et en anglais."
       },
       "wrapped": {
         "title": "WrappedZap",

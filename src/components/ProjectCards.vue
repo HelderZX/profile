@@ -119,6 +119,12 @@ import tmScreen2 from '@/images/timer/screen2.png'
 import tmScreen3 from '@/images/timer/screen3.png'
 import wtScreen1 from '@/images/weather/screen1.png'
 
+// cá fora. (Lisbon cultural guide)
+import caforaLogo from '@/images/cafora/logo.png'
+import caforaScreen1 from '@/images/cafora/screen1.jpeg'
+import caforaScreen2 from '@/images/cafora/screen2.jpeg'
+import caforaScreen3 from '@/images/cafora/screen3.jpeg'
+
 // WrappedZap (WhatsApp Wrapped)
 import wrappedLogo from '@/images/wrapped/logo.svg'
 import wrappedScreen1 from '@/images/wrapped/screen1.jpeg'
@@ -132,11 +138,25 @@ const logoLoaded = reactive({})
 
 const projects = computed(() => [
   {
+    id: 'ca-fora',
+    logo: caforaLogo,
+    title: t('project.cafora.title'),
+    descriptions: [t('project.cafora.desc1'), t('project.cafora.desc2')],
+    liveUrl: 'https://ca-fora.com/',
+    githubUrl: '',
+    actionLabel: t('project.cafora.open'),
+    screens: [
+      { src: caforaScreen1 },
+      { src: caforaScreen2 },
+      { src: caforaScreen3 }
+    ],
+  },
+  {
     id: 'wrapped',
     logo: wrappedLogo,
     title: t('project.wrapped.title'),
     descriptions: [t('project.wrapped.desc1'), t('project.wrapped.desc2')],
-    liveUrl: 'https://whatsapp-wrapped.helderzx.website/',
+    liveUrl: 'https://whatsapp-wrapped.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/whatsapp-wrapped',
     actionLabel: t('project.wrapped.open'),
     screens: [
@@ -150,7 +170,7 @@ const projects = computed(() => [
     logo: mapMindLogo,
     title: t('project.mapmind.title'),
     descriptions: [t('project.mapmind.desc1'), t('project.mapmind.desc2')],
-    liveUrl: 'https://mapmind.helderzx.website/',
+    liveUrl: 'https://mapmind.helderzx.com/',
     githubUrl: '',
     actionLabel: t('project.mapmind.open'),
     screens: [{ src: mmScreen1 }, { src: mmScreen2 }],
@@ -180,7 +200,7 @@ const projects = computed(() => [
     logo: weatherLogo,
     title: t('project.weather.title'),
     descriptions: [t('project.weather.desc')],
-    liveUrl: 'https://weather.helderzx.website/',
+    liveUrl: 'https://weather.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/weather',
     actionLabel: t('project.weather.open'),
     screens: [{ src: wtScreen1 }],
