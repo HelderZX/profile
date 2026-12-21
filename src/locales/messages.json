@@ -106,7 +106,7 @@
         "desc2": "Junta sete empresas (Carris Metropolitana, Carris, Metro de Lisboa, CP, Fertagus, Metro do Porto e STCP) e sugere trajetos com uma mudança. App web instalável, feita em SvelteKit e MapLibre."
       },
       "wrapped": {
-        "title": "WrappedZap",
+        "title": "Recap",
         "desc1": "Carregas a conversa exportada do WhatsApp e ficas com o resumo da conversa inteira ou de cada ano: quem escreve mais, a que horas, os emojis mais usados e os prémios do grupo.",
         "desc2": "A conversa é lida no navegador e não é enviada para lado nenhum. Dá para conversas a dois e para grupos, exportadas do Android ou do iPhone.",
         "coming": "Em breve"
@@ -228,7 +228,7 @@
         "desc2": "It brings together seven operators (Carris Metropolitana, Carris, Lisbon Metro, CP, Fertagus, Porto Metro and STCP) and suggests trips with one change. An installable web app built with SvelteKit and MapLibre."
       },
       "wrapped": {
-        "title": "WrappedZap",
+        "title": "Recap",
         "desc1": "Upload a chat exported from WhatsApp and get a summary of the whole chat or of each year: who writes the most, at what time, the favourite emojis and the group awards.",
         "desc2": "The chat is read in the browser and never sent anywhere. Works with one to one chats and groups, exported from Android or iPhone.",
         "coming": "Coming soon"
@@ -350,7 +350,7 @@
         "desc2": "Réunit sept opérateurs (Carris Metropolitana, Carris, Métro de Lisbonne, CP, Fertagus, Métro de Porto et STCP) et propose des trajets avec une correspondance. Application web installable, faite avec SvelteKit et MapLibre."
       },
       "wrapped": {
-        "title": "WrappedZap",
+        "title": "Recap",
         "desc1": "Importez une conversation exportée de WhatsApp et obtenez le bilan de toute la conversation ou de chaque année : qui écrit le plus, à quelle heure, les emojis préférés et les prix du groupe.",
         "desc2": "La conversation est lue dans le navigateur et n'est envoyée nulle part. Fonctionne avec les conversations à deux et les groupes, exportées depuis Android ou iPhone.",
         "coming": "Bientôt disponible"
