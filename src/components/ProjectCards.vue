@@ -59,7 +59,7 @@
       <h3 class="more">{{ t('project.more') }}</h3>
       <div class="grid">
         <article v-for="project in others" :key="project.id" class="card card--small">
-          <img :src="project.screens[0].src" :alt="project.title" class="thumb" loading="lazy" />
+          <img :src="project.screens[0].src" :alt="project.title" class="thumb" :style="project.focus && { objectPosition: project.focus }" loading="lazy" />
           <div class="body body--small">
             <div class="head">
               <img :src="project.logo" alt="" class="logo logo--sm" />
@@ -223,6 +223,7 @@ const projects = computed(() => [
     liveUrl: 'https://temporeal.helderzx.com/',
     githubUrl: '',
     screens: screens(trScreen1, trScreen2),
+    focus: '0% 0%',
   },
   {
     id: 'tutubaroes',
@@ -233,6 +234,7 @@ const projects = computed(() => [
     liveUrl: 'https://sharks.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/shark',
     screens: screens(tbScreen1, tbScreen2, tbScreen3),
+    focus: '0% 0%',
   },
   {
     id: 'ciclo',
@@ -274,6 +276,7 @@ const projects = computed(() => [
     liveUrl: 'https://weather.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/weather',
     screens: screens(wtScreen1, wtScreen2, wtScreen3),
+    focus: '0% 0%',
   },
 ])
 
@@ -569,7 +572,7 @@ function openProject(project) {
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  object-position: left top;
+  object-position: center top;
   border-bottom: 1px solid #2a2a2a;
   transition: transform 0.4s var(--curva);
 }
@@ -693,9 +696,6 @@ function openProject(project) {
   }
   .grid {
     gap: 0.75rem;
-  }
-  .thumb {
-    aspect-ratio: 4 / 3;
   }
   .body--small {
     padding: 0.75rem 0.75rem 0.85rem;
