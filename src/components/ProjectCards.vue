@@ -8,14 +8,11 @@
 
       <!-- Em destaque: o primeiro largo, os outros dois lado a lado -->
       <article v-if="main" class="card card--wide">
-        <button type="button" class="shot shot--wide" :aria-label="`${t('project.details')}: ${main.title}`" @click="openProject(main)">
-          <img :src="main.screens[0].src" :alt="main.title" loading="lazy" />
+        <button type="button" class="shot" :aria-label="`${t('project.details')}: ${main.title}`" @click="openProject(main)">
+          <img :src="main.cover" alt="" loading="lazy" />
         </button>
         <div class="body body--wide">
-          <div class="head">
-            <img :src="main.logo" alt="" class="logo logo--lg" />
-            <h3 class="name name--lg">{{ main.title }}</h3>
-          </div>
+          <h3 class="so-leitor">{{ main.title }}</h3>
           <p class="desc desc--lg">{{ main.descriptions[0] }}</p>
           <ul class="tech">
             <li v-for="tag in main.tech" :key="tag">{{ tag }}</li>
@@ -33,13 +30,10 @@
       <div class="pair">
         <article v-for="project in pair" :key="project.id" class="card">
           <button type="button" class="shot" :aria-label="`${t('project.details')}: ${project.title}`" @click="openProject(project)">
-            <img :src="project.screens[0].src" :alt="project.title" loading="lazy" />
+            <img :src="project.cover" alt="" loading="lazy" />
           </button>
           <div class="body">
-            <div class="head">
-              <img :src="project.logo" alt="" class="logo" />
-              <h3 class="name">{{ project.title }}</h3>
-            </div>
+            <h3 class="so-leitor">{{ project.title }}</h3>
             <p class="desc">{{ project.descriptions[0] }}</p>
             <ul class="tech">
               <li v-for="tag in project.tech" :key="tag">{{ tag }}</li>
@@ -59,12 +53,9 @@
       <h3 class="more">{{ t('project.more') }}</h3>
       <div class="grid">
         <article v-for="project in others" :key="project.id" class="card card--small">
-          <img :src="project.screens[0].src" :alt="project.title" class="thumb" :style="project.focus && { objectPosition: project.focus }" loading="lazy" />
+          <img :src="project.cover" alt="" class="thumb" loading="lazy" />
           <div class="body body--small">
-            <div class="head">
-              <img :src="project.logo" alt="" class="logo logo--sm" />
-              <h3 class="name name--sm">{{ project.title }}</h3>
-            </div>
+            <h3 class="so-leitor">{{ project.title }}</h3>
             <p class="desc desc--sm">{{ project.descriptions[0] }}</p>
             <ul class="tech tech--sm">
               <li v-for="tag in project.tech" :key="tag">{{ tag }}</li>
@@ -180,12 +171,23 @@ const { t } = useI18n()
 const dialogVisible = ref(false)
 const selectedProject = ref(null)
 
+import caforaCover from '@/images/covers/ca-fora.jpg'
+import mapmindCover from '@/images/covers/map-mind.jpg'
+import wrappedCover from '@/images/covers/wrapped.jpg'
+import tempoRealCover from '@/images/covers/tempo-real.jpg'
+import tutubaroesCover from '@/images/covers/tutubaroes.jpg'
+import cicloCover from '@/images/covers/ciclo.jpg'
+import ticTacToeCover from '@/images/covers/tic-tac-toe.jpg'
+import timerCover from '@/images/covers/timer.jpg'
+import weatherCover from '@/images/covers/weather.jpg'
+
 const screens = (...list) => list.map((src) => ({ src }))
 
 // Por ordem: os três primeiros ficam em destaque
 const projects = computed(() => [
   {
     id: 'ca-fora',
+    cover: caforaCover,
     logo: caforaLogo,
     title: t('project.cafora.title'),
     descriptions: [t('project.cafora.desc1'), t('project.cafora.desc2')],
@@ -196,6 +198,7 @@ const projects = computed(() => [
   },
   {
     id: 'map-mind',
+    cover: mapmindCover,
     logo: mapMindLogo,
     title: t('project.mapmind.title'),
     descriptions: [t('project.mapmind.desc1'), t('project.mapmind.desc2')],
@@ -206,6 +209,7 @@ const projects = computed(() => [
   },
   {
     id: 'wrapped',
+    cover: wrappedCover,
     logo: wrappedLogo,
     title: t('project.wrapped.title'),
     descriptions: [t('project.wrapped.desc1'), t('project.wrapped.desc2')],
@@ -216,6 +220,7 @@ const projects = computed(() => [
   },
   {
     id: 'tempo-real',
+    cover: tempoRealCover,
     logo: tempoRealLogo,
     title: t('project.temporeal.title'),
     descriptions: [t('project.temporeal.desc1'), t('project.temporeal.desc2')],
@@ -223,10 +228,10 @@ const projects = computed(() => [
     liveUrl: 'https://temporeal.helderzx.com/',
     githubUrl: '',
     screens: screens(trScreen1, trScreen2),
-    focus: '0% 0%',
   },
   {
     id: 'tutubaroes',
+    cover: tutubaroesCover,
     logo: tutubaroesLogo,
     title: t('project.tutubaroes.title'),
     descriptions: [t('project.tutubaroes.desc1'), t('project.tutubaroes.desc2')],
@@ -234,10 +239,10 @@ const projects = computed(() => [
     liveUrl: 'https://sharks.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/shark',
     screens: screens(tbScreen1, tbScreen2, tbScreen3),
-    focus: '0% 0%',
   },
   {
     id: 'ciclo',
+    cover: cicloCover,
     logo: cicloLogo,
     title: t('project.ciclo.title'),
     descriptions: [t('project.ciclo.desc1'), t('project.ciclo.desc2')],
@@ -249,6 +254,7 @@ const projects = computed(() => [
   },
   {
     id: 'tic-tac-toe',
+    cover: ticTacToeCover,
     logo: ticTacToeLogo,
     title: t('project.tictactoe.title'),
     descriptions: [t('project.tictactoe.desc')],
@@ -259,6 +265,7 @@ const projects = computed(() => [
   },
   {
     id: 'timer',
+    cover: timerCover,
     logo: timerLogo,
     title: t('project.timer.title'),
     descriptions: [t('project.timer.desc')],
@@ -269,6 +276,7 @@ const projects = computed(() => [
   },
   {
     id: 'weather',
+    cover: weatherCover,
     logo: weatherLogo,
     title: t('project.weather.title'),
     descriptions: [t('project.weather.desc')],
@@ -276,7 +284,6 @@ const projects = computed(() => [
     liveUrl: 'https://weather.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/weather',
     screens: screens(wtScreen1, wtScreen2, wtScreen3),
-    focus: '0% 0%',
   },
 ])
 
@@ -352,40 +359,37 @@ function openProject(project) {
   }
 }
 
-/* Imagem do projeto, a espreitar do topo */
+/* Imagem do projeto: a imagem larga da loja, de ponta a ponta */
 .shot {
-  display: flex;
-  align-items: flex-end;
-  padding: 22px 22px 0;
+  display: block;
+  padding: 0;
   background: #202020;
   border: 0;
   cursor: pointer;
   overflow: hidden;
 }
 
-.shot--wide {
-  padding: 28px 0 0 28px;
-}
-
 .shot img {
   display: block;
   width: 100%;
-  aspect-ratio: 1920 / 869;
+  aspect-ratio: 1024 / 500;
   object-fit: cover;
-  object-position: left top;
-  border-radius: 10px 10px 0 0;
-  box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.35);
   transition: transform 0.4s var(--curva);
-  transform-origin: bottom center;
-}
-
-.shot--wide img {
-  border-radius: 12px 0 0 0;
 }
 
 .shot:focus-visible {
   outline: 2px solid var(--p-primary-400);
   outline-offset: -2px;
+}
+
+/* O nome já está escrito na imagem; fica para quem usa leitor de ecrã */
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 
 .body {
@@ -401,48 +405,12 @@ function openProject(project) {
   gap: 1rem;
 }
 
-.head {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-}
 
-.logo {
-  width: 44px;
-  height: 44px;
-  border-radius: 11px;
-  object-fit: contain;
-  flex-shrink: 0;
-}
 
-.logo--lg {
-  width: 52px;
-  height: 52px;
-  border-radius: 13px;
-}
 
-.logo--sm {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-}
 
-.name {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 1.4rem;
-  font-weight: 600;
-  color: #f2f2f2;
-  margin: 0;
-  line-height: 1.15;
-}
 
-.name--lg {
-  font-size: 1.75rem;
-}
 
-.name--sm {
-  font-size: 1.1rem;
-}
 
 .desc {
   margin: 0;
@@ -570,9 +538,8 @@ function openProject(project) {
 .thumb {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1024 / 500;
   object-fit: cover;
-  object-position: center top;
   border-bottom: 1px solid #2a2a2a;
   transition: transform 0.4s var(--curva);
 }
@@ -656,12 +623,6 @@ function openProject(project) {
   .card--wide {
     grid-template-columns: 1fr;
   }
-  .shot--wide {
-    padding: 22px 22px 0;
-  }
-  .shot--wide img {
-    border-radius: 10px 10px 0 0;
-  }
   .body--wide {
     padding: 1.5rem 1.6rem 1.6rem;
   }
@@ -679,17 +640,10 @@ function openProject(project) {
   .card--wide {
     margin-bottom: 1rem;
   }
-  .shot,
-  .shot--wide {
-    padding: 14px 14px 0;
-  }
   .body,
   .body--wide {
     padding: 1.1rem 1.1rem 1.2rem;
     gap: 0.75rem;
-  }
-  .name--lg {
-    font-size: 1.4rem;
   }
   .actions .btn--primary {
     flex: 1;
@@ -700,14 +654,6 @@ function openProject(project) {
   .body--small {
     padding: 0.75rem 0.75rem 0.85rem;
     gap: 0.5rem;
-  }
-  .logo--sm {
-    width: 26px;
-    height: 26px;
-    border-radius: 7px;
-  }
-  .name--sm {
-    font-size: 0.95rem;
   }
   .desc--sm {
     font-size: 0.8rem;
