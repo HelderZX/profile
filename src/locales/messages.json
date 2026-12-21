@@ -57,8 +57,20 @@
       "mapmind": {
         "title": "MAP MIND",
         "open": "Ver Projeto",
-        "desc1": "Explora o mapa e aprende curiosidades sobre cada país, desde localização até informações culturais e geográficas.",
-        "desc2": "Um jogo educativo, dinâmico e envolvente — perfeito para aprender e divertir-te ao mesmo tempo!"
+        "desc1": "Jogo de geografia: lê o nome do país e encontra-o no mapa-mundo.",
+        "desc2": "Seis modos de jogo, do contrarrelógio às silhuetas, e um desafio novo todos os dias, igual para toda a gente. No site e na app Android."
+      },
+      "tutubaroes": {
+        "title": "Tutubarões",
+        "open": "Ver o site",
+        "desc1": "Mergulha da superfície até mais de mil metros e conhece 30 tubarões à profundidade onde vivem.",
+        "desc2": "Cada tubarão tem tamanho, estado de conservação e curiosidades verificadas, com uma comparação à escala de uma pessoa e um quiz de verdadeiro ou falso. Feito em HTML, CSS e JavaScript, sem bibliotecas."
+      },
+      "ciclo": {
+        "title": "Ciclo",
+        "soon": "Em breve na Play Store",
+        "desc1": "App Android com calendário e lembretes para o anel contraceptivo: avisa a hora de remover e de inserir, e guarda o que já fizeste.",
+        "desc2": "Ajuda para quando algo corre mal, modo discreto nas notificações, tema claro e escuro, em português e inglês. Sem conta e sem internet: tudo fica no telemóvel. Feita em React Native com Expo."
       },
       "flappy": {
         "title": "FLAPPY DUCK",
@@ -69,12 +81,13 @@
       "tictactoe": {
         "title": "TIC-TAC-TOE",
         "play": "Jogar",
-        "desc": "Um jogo clássico de tabuleiro desenvolvido para o navegador. Permite que dois jogadores disputem entre si num tabuleiro 3x3, com lógica para detetar automaticamente vitórias, empates e reiniciar a partida. O foco esteve em criar uma interface simples e intuitiva, aliando boa experiência de utilização à implementação da lógica do jogo."
+        "desc1": "O jogo do galo no navegador, para duas pessoas num tabuleiro 3×3.",
+        "desc2": "Deteta sozinho vitórias e empates e recomeça a partida. O foco esteve numa interface simples e clara, junto com a lógica do jogo."
       },
       "timer": {
         "title": "Timer",
         "try": "Experimentar",
-        "desc": "Este projeto é uma aplicação web interativa que reúne três ferramentas essenciais do dia a dia: cronômetro, relógio em tempo real e temporizador personalizável."
+        "desc": "Uma aplicação web que junta três ferramentas do dia a dia: cronómetro, relógio em tempo real e temporizador personalizável."
       },
       "weather": {
         "title": "Weather",
@@ -86,6 +99,12 @@
         "open": "Ver o site",
         "desc1": "Guia cultural de Lisboa: a agenda da semana (concertos, exposições, teatro, cinema), mais de 1600 lugares no mapa e um planeador que monta o dia com horas e caminhos.",
         "desc2": "Nuxt, Vue e Postgres num servidor próprio (Hetzner, Docker, Caddy), com entrada pela Google, emails, curadoria assistida por IA e o site todo em português e inglês."
+      },
+      "temporeal": {
+        "title": "Tempo Real",
+        "open": "Ver o site",
+        "desc1": "Transportes de Lisboa e do Porto em tempo real: mapa com as paragens, próximas partidas, traçado das linhas e a posição dos veículos ao vivo.",
+        "desc2": "Junta sete empresas (Carris Metropolitana, Carris, Metro de Lisboa, CP, Fertagus, Metro do Porto e STCP) e sugere trajetos com uma mudança. App web instalável, feita em SvelteKit e MapLibre."
       },
       "wrapped": {
         "title": "WrappedZap",
@@ -163,8 +182,20 @@
       "mapmind": {
         "title": "MAP MIND",
         "open": "View Project",
-        "desc1": "Explore the map and learn curiosities about each country, from location to cultural and geographic information.",
-        "desc2": "An educational, dynamic and engaging game — perfect to learn and have fun at the same time!"
+        "desc1": "A geography game: read the country's name and find it on the world map.",
+        "desc2": "Six game modes, from time attack to silhouettes, and a new daily challenge that is the same for everyone. On the web and as an Android app."
+      },
+      "tutubaroes": {
+        "title": "Tutubarões",
+        "open": "Visit the site",
+        "desc1": "Dive from the surface to over a thousand metres and meet 30 sharks at the depth where they live.",
+        "desc2": "Each shark has its size, conservation status and fact-checked trivia, with a size comparison next to a person and a true-or-false quiz. Built with plain HTML, CSS and JavaScript."
+      },
+      "ciclo": {
+        "title": "Ciclo",
+        "soon": "Coming soon to Google Play",
+        "desc1": "An Android app with a calendar and reminders for the contraceptive ring: it tells you when to remove and insert it, and keeps a record.",
+        "desc2": "Help for when something goes wrong, a discreet mode for notifications, light and dark themes, in Portuguese and English. No account and no internet: everything stays on the phone. Built with React Native and Expo."
       },
       "flappy": {
         "title": "FLAPPY DUCK",
@@ -175,7 +206,8 @@
       "tictactoe": {
         "title": "TIC-TAC-TOE",
         "play": "Play",
-        "desc": "A classic board game developed for the browser. It allows two players to compete on a 3x3 board, with logic to automatically detect wins, draws and reset the game. The focus was to build a simple and intuitive UI, combining good UX with the game's logic implementation."
+        "desc1": "Tic-tac-toe in the browser, for two players on a 3×3 board.",
+        "desc2": "It detects wins and draws on its own and restarts the game. The focus was a simple, clear interface alongside the game logic."
       },
       "timer": {
         "title": "Timer",
@@ -192,6 +224,12 @@
         "open": "Visit the site",
         "desc1": "A cultural guide to Lisbon: the week's listings (concerts, exhibitions, theatre, cinema), over 1600 places on the map and a planner that builds your day with times and routes.",
         "desc2": "Nuxt, Vue and Postgres on its own server (Hetzner, Docker, Caddy), with Google sign-in, email, AI-assisted curation and the whole site in Portuguese and English."
+      },
+      "temporeal": {
+        "title": "Tempo Real",
+        "open": "Visit the site",
+        "desc1": "Real-time public transport for Lisbon and Porto: a map of stops, next departures, line routes and live vehicle positions.",
+        "desc2": "It brings together seven operators (Carris Metropolitana, Carris, Lisbon Metro, CP, Fertagus, Porto Metro and STCP) and suggests trips with one change. An installable web app built with SvelteKit and MapLibre."
       },
       "wrapped": {
         "title": "WrappedZap",
@@ -269,8 +307,20 @@
       "mapmind": {
         "title": "MAP MIND",
         "open": "Voir le Projet",
-        "desc1": "Explore la carte et découvre des curiosités sur chaque pays, de la localisation aux informations culturelles et géographiques.",
-        "desc2": "Un jeu éducatif, dynamique et captivant — parfait pour apprendre et s'amuser en même temps !"
+        "desc1": "Un jeu de géographie : lis le nom du pays et trouve-le sur la carte du monde.",
+        "desc2": "Six modes de jeu, du contre-la-montre aux silhouettes, et un nouveau défi chaque jour, le même pour tout le monde. Sur le web et en application Android."
+      },
+      "tutubaroes": {
+        "title": "Tutubarões",
+        "open": "Voir le site",
+        "desc1": "Plonge de la surface à plus de mille mètres et découvre 30 requins à la profondeur où ils vivent.",
+        "desc2": "Chaque requin a sa taille, son statut de conservation et des anecdotes vérifiées, avec une comparaison à l'échelle d'une personne et un quiz vrai ou faux. Fait en HTML, CSS et JavaScript, sans bibliothèques."
+      },
+      "ciclo": {
+        "title": "Ciclo",
+        "soon": "Bientôt sur Google Play",
+        "desc1": "Une application Android avec calendrier et rappels pour l'anneau contraceptif : elle indique quand le retirer et le remettre, et garde un historique.",
+        "desc2": "Aide en cas d'imprévu, mode discret pour les notifications, thème clair et sombre, en portugais et en anglais. Sans compte et sans internet : tout reste sur le téléphone. Fait avec React Native et Expo."
       },
       "flappy": {
         "title": "FLAPPY DUCK",
@@ -281,7 +331,8 @@
       "tictactoe": {
         "title": "TIC-TAC-TOE",
         "play": "Jouer",
-        "desc": "Un jeu de plateau classique développé pour le navigateur. Il permet à deux joueurs de s'affronter sur un plateau 3x3, avec une logique de détection automatique des victoires, des égalités et de réinitialisation de la partie. L'accent a été mis sur la création d'une interface simple et intuitive, alliant une bonne expérience utilisateur à l'implémentation de la logique du jeu."
+        "desc1": "Le morpion dans le navigateur, pour deux joueurs sur une grille 3×3.",
+        "desc2": "Il détecte seul les victoires et les matchs nuls et relance la partie. L'accent a été mis sur une interface simple et claire, avec la logique du jeu."
       },
       "timer": {
         "title": "Minuteur",
@@ -298,6 +349,12 @@
         "open": "Voir le site",
         "desc1": "Un guide culturel de Lisbonne : l'agenda de la semaine (concerts, expositions, théâtre, cinéma), plus de 1600 lieux sur la carte et un planificateur qui organise la journée avec horaires et trajets.",
         "desc2": "Nuxt, Vue et Postgres sur son propre serveur (Hetzner, Docker, Caddy), avec connexion Google, e-mails, curation assistée par IA et tout le site en portugais et en anglais."
+      },
+      "temporeal": {
+        "title": "Tempo Real",
+        "open": "Voir le site",
+        "desc1": "Les transports de Lisbonne et de Porto en temps réel : carte des arrêts, prochains départs, tracé des lignes et position des véhicules en direct.",
+        "desc2": "Réunit sept opérateurs (Carris Metropolitana, Carris, Métro de Lisbonne, CP, Fertagus, Métro de Porto et STCP) et propose des trajets avec une correspondance. Application web installable, faite avec SvelteKit et MapLibre."
       },
       "wrapped": {
         "title": "WrappedZap",

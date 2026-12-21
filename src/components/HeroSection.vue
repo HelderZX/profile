@@ -183,7 +183,7 @@ onUnmounted(() => clearTimeout(timeout))
 }
 
 .hero-text {
-  padding-top: 5rem;
+  padding-top: 0;
 }
 
 .hero-greeting {
@@ -308,7 +308,8 @@ onUnmounted(() => clearTimeout(timeout))
 }
 
 .hero-grid {
-  min-height: 100vh;
+  min-height: min(100vh, 820px);
+  padding-top: 4rem;
 }
 
 @media (max-width: 768px) {

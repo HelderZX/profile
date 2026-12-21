@@ -20,6 +20,9 @@
               <span v-if="project.githubUrl" class="project-link">
                 <i class="pi pi-github"></i> GitHub
               </span>
+              <span v-if="project.note" class="project-link">
+                <i class="pi pi-clock"></i> {{ project.note }}
+              </span>
               <span v-if="project.liveUrl" class="project-link primary">
                 <i class="pi pi-external-link"></i> {{ project.actionLabel }}
               </span>
@@ -43,7 +46,10 @@
                   <span v-if="project.githubUrl" class="project-link">
                     <i class="pi pi-github"></i> GitHub
                   </span>
-                  <span v-if="project.liveUrl" class="project-link primary">
+                  <span v-if="project.note" class="project-link">
+                <i class="pi pi-clock"></i> {{ project.note }}
+              </span>
+              <span v-if="project.liveUrl" class="project-link primary">
                     <i class="pi pi-external-link"></i> {{ project.actionLabel }}
                   </span>
                 </div>
@@ -83,6 +89,9 @@
           </div>
 
           <div class="dialog-actions">
+            <span v-if="selectedProject.note" class="dialog-note">
+              <i class="pi pi-clock"></i> {{ selectedProject.note }}
+            </span>
             <a v-if="selectedProject.githubUrl" :href="selectedProject.githubUrl" target="_blank" class="dialog-btn dialog-btn--ghost">
               <i class="pi pi-github"></i> GitHub
             </a>
@@ -105,13 +114,13 @@ import Skeleton from 'primevue/skeleton'
 import Carousel from 'primevue/carousel'
 
 
-import mapMindLogo from '@/images/map-mind/logo3.svg'
+import mapMindLogo from '@/images/map-mind/logo.svg'
 import ticTacToeLogo from '@/images/tic-tac-toe/logo.png'
 import timerLogo from '@/images/timer/logo3.svg'
 import weatherLogo from '@/images/weather/logo.svg'
 
-import mmScreen1 from '@/images/map-mind/screen1.png'
-import mmScreen2 from '@/images/map-mind/screen2.png'
+import mmScreen1 from '@/images/map-mind/screen1.jpeg'
+import mmScreen2 from '@/images/map-mind/screen2.jpeg'
 import ttScreen1 from '@/images/tic-tac-toe/screen1.png'
 import ttScreen2 from '@/images/tic-tac-toe/screen2.png'
 import tmScreen1 from '@/images/timer/screen1.png'
@@ -124,6 +133,22 @@ import caforaLogo from '@/images/cafora/logo.png'
 import caforaScreen1 from '@/images/cafora/screen1.jpeg'
 import caforaScreen2 from '@/images/cafora/screen2.jpeg'
 import caforaScreen3 from '@/images/cafora/screen3.jpeg'
+
+// Tempo Real (transportes em tempo real)
+import tempoRealLogo from '@/images/tempo-real/logo.svg'
+import trScreen1 from '@/images/tempo-real/screen1.jpeg'
+import trScreen2 from '@/images/tempo-real/screen2.jpeg'
+
+// Tutubarões
+import tutubaroesLogo from '@/images/tutubaroes/logo.svg'
+import tbScreen1 from '@/images/tutubaroes/screen1.jpeg'
+import tbScreen2 from '@/images/tutubaroes/screen2.jpeg'
+import tbScreen3 from '@/images/tutubaroes/screen3.jpeg'
+
+// Ciclo (app do anel)
+import cicloLogo from '@/images/ciclo/logo.png'
+import ciScreen1 from '@/images/ciclo/screen1.jpeg'
+import ciScreen2 from '@/images/ciclo/screen2.jpeg'
 
 // WrappedZap (WhatsApp Wrapped)
 import wrappedLogo from '@/images/wrapped/logo.svg'
@@ -152,6 +177,46 @@ const projects = computed(() => [
     ],
   },
   {
+    id: 'tempo-real',
+    logo: tempoRealLogo,
+    title: t('project.temporeal.title'),
+    descriptions: [t('project.temporeal.desc1'), t('project.temporeal.desc2')],
+    liveUrl: 'https://temporeal.helderzx.com/',
+    githubUrl: '',
+    actionLabel: t('project.temporeal.open'),
+    screens: [{ src: trScreen1 }, { src: trScreen2 }],
+  },
+  {
+    id: 'map-mind',
+    logo: mapMindLogo,
+    title: t('project.mapmind.title'),
+    descriptions: [t('project.mapmind.desc1'), t('project.mapmind.desc2')],
+    liveUrl: 'https://mapmind.helderzx.com/',
+    githubUrl: '',
+    actionLabel: t('project.mapmind.open'),
+    screens: [{ src: mmScreen1 }, { src: mmScreen2 }],
+  },
+  {
+    id: 'tutubaroes',
+    logo: tutubaroesLogo,
+    title: t('project.tutubaroes.title'),
+    descriptions: [t('project.tutubaroes.desc1'), t('project.tutubaroes.desc2')],
+    liveUrl: 'https://sharks.helderzx.com/',
+    githubUrl: 'https://github.com/HelderZX/shark',
+    actionLabel: t('project.tutubaroes.open'),
+    screens: [{ src: tbScreen1 }, { src: tbScreen2 }, { src: tbScreen3 }],
+  },
+  {
+    id: 'ciclo',
+    logo: cicloLogo,
+    title: t('project.ciclo.title'),
+    descriptions: [t('project.ciclo.desc1'), t('project.ciclo.desc2')],
+    liveUrl: '',
+    githubUrl: '',
+    note: t('project.ciclo.soon'),
+    screens: [{ src: ciScreen1 }, { src: ciScreen2 }],
+  },
+  {
     id: 'wrapped',
     logo: wrappedLogo,
     title: t('project.wrapped.title'),
@@ -166,20 +231,10 @@ const projects = computed(() => [
     ],
   },
   {
-    id: 'map-mind',
-    logo: mapMindLogo,
-    title: t('project.mapmind.title'),
-    descriptions: [t('project.mapmind.desc1'), t('project.mapmind.desc2')],
-    liveUrl: 'https://mapmind.helderzx.com/',
-    githubUrl: '',
-    actionLabel: t('project.mapmind.open'),
-    screens: [{ src: mmScreen1 }, { src: mmScreen2 }],
-  },
-  {
     id: 'tic-tac-toe',
     logo: ticTacToeLogo,
     title: t('project.tictactoe.title'),
-    descriptions: [t('project.tictactoe.desc')],
+    descriptions: [t('project.tictactoe.desc1'), t('project.tictactoe.desc2')],
     liveUrl: 'https://helderzx.github.io/tic-tac-toe/',
     githubUrl: 'https://github.com/HelderZX/tic-tac-toe',
     actionLabel: t('project.tictactoe.play'),
@@ -476,6 +531,14 @@ function openProject(project) {
   border-top: 1px solid #222;
 }
 
+.dialog-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #999;
+}
+
 .dialog-btn {
   display: inline-flex;
   align-items: center;
@@ -520,6 +583,15 @@ function openProject(project) {
 .project-dialog .p-galleria {
   background: transparent !important;
   border-radius: 0 !important;
+}
+
+.projects-section .p-carousel-indicator-list {
+  flex-wrap: nowrap;
+  gap: 0.35rem;
+}
+
+.projects-section .p-carousel-indicator-button {
+  width: 1.1rem;
 }
 
 .project-dialog .p-galleria-indicators {
