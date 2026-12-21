@@ -6,7 +6,7 @@
       </h2>
       <p class="section-subtitle text-center">{{ t('project.subtitle') }}</p>
 
-      <!-- Em destaque: o primeiro largo, os outros dois lado a lado -->
+      <!-- Em destaque: o primeiro largo, os outros três lado a lado -->
       <article v-if="main" class="card card--wide">
         <button type="button" class="shot" :aria-label="`${t('project.details')}: ${main.title}`" @click="openProject(main)">
           <img :src="main.cover" alt="" loading="lazy" />
@@ -27,8 +27,8 @@
         </div>
       </article>
 
-      <div class="pair">
-        <article v-for="project in pair" :key="project.id" class="card">
+      <div class="featured">
+        <article v-for="project in featured" :key="project.id" class="card">
           <button type="button" class="shot" :aria-label="`${t('project.details')}: ${project.title}`" @click="openProject(project)">
             <img :src="project.cover" alt="" loading="lazy" />
           </button>
@@ -42,7 +42,7 @@
               <a v-if="project.liveUrl" :href="project.liveUrl" target="_blank" rel="noopener" class="btn btn--primary">
                 {{ t('project.open') }} <i class="pi pi-arrow-up-right"></i>
               </a>
-              <a v-if="project.githubUrl" :href="project.githubUrl" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+              <a v-if="project.githubUrl" :href="project.githubUrl" target="_blank" rel="noopener" class="btn btn--ghost btn--icon" aria-label="GitHub" title="GitHub"><i class="pi pi-github"></i></a>
               <button type="button" class="btn btn--ghost" @click="openProject(project)">{{ t('project.details') }}</button>
             </div>
           </div>
@@ -172,6 +172,10 @@ const dialogVisible = ref(false)
 const selectedProject = ref(null)
 
 import caforaCover from '@/images/covers/ca-fora.jpg'
+import roletaCover from '@/images/covers/roleta.jpg'
+import roletaLogo from '@/images/roleta/logo.png'
+import roletaScreen1 from '@/images/roleta/screen1.jpeg'
+import roletaScreen2 from '@/images/roleta/screen2.jpeg'
 import mapmindCover from '@/images/covers/map-mind.jpg'
 import wrappedCover from '@/images/covers/wrapped.jpg'
 import tempoRealCover from '@/images/covers/tempo-real.jpg'
@@ -217,6 +221,17 @@ const projects = computed(() => [
     liveUrl: 'https://whatsapp-wrapped.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/whatsapp-wrapped',
     screens: screens(wrappedScreen1, wrappedScreen2, wrappedScreen3),
+  },
+  {
+    id: 'roleta',
+    cover: roletaCover,
+    logo: roletaLogo,
+    title: t('project.roleta.title'),
+    descriptions: [t('project.roleta.desc1'), t('project.roleta.desc2')],
+    tech: ['Nuxt', 'Vue', 'Supabase', 'Tailwind'],
+    liveUrl: 'https://roleta.helderzx.com/',
+    githubUrl: '',
+    screens: screens(roletaScreen1, roletaScreen2),
   },
   {
     id: 'tempo-real',
@@ -288,8 +303,8 @@ const projects = computed(() => [
 ])
 
 const main = computed(() => projects.value[0])
-const pair = computed(() => projects.value.slice(1, 3))
-const others = computed(() => projects.value.slice(3))
+const featured = computed(() => projects.value.slice(1, 4))
+const others = computed(() => projects.value.slice(4))
 
 function openProject(project) {
   selectedProject.value = project
@@ -342,9 +357,9 @@ function openProject(project) {
   margin-bottom: 1.5rem;
 }
 
-.pair {
+.featured {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
@@ -484,8 +499,21 @@ function openProject(project) {
   transition: background 0.18s var(--curva), border-color 0.18s var(--curva), color 0.18s var(--curva), transform 0.18s var(--curva);
 }
 
+.btn--icon {
+  width: 44px;
+  padding: 0;
+}
+
+.featured .btn:not(.btn--icon) {
+  padding: 0 1rem;
+}
+
 .btn i {
   font-size: 0.8rem;
+}
+
+.btn--icon i {
+  font-size: 1.1rem;
 }
 
 .btn:active {
@@ -631,10 +659,16 @@ function openProject(project) {
   }
 }
 
+/* Os três destaques só cabem lado a lado com os botões numa linha a partir daqui */
+@media (max-width: 999px) {
+  .featured {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Telemóvel: tudo numa coluna; os pequenos dois a dois */
 @media (max-width: 640px) {
-  .pair {
-    grid-template-columns: 1fr;
+  .featured {
     gap: 1rem;
   }
   .card--wide {

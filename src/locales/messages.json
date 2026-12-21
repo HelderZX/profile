@@ -102,6 +102,11 @@
         "title": "Recap",
         "desc1": "Exportas uma conversa do WhatsApp e vês quem escreve mais, a que horas falam e que emojis usam. Dá para ver a conversa toda ou ano a ano.",
         "desc2": "Serve para conversas a dois e para grupos. Nos grupos há prémios, como quem responde mais depressa ou quem escreve de madrugada."
+      },
+      "roleta": {
+        "title": "Roleta da Procrastinação",
+        "desc1": "Juntas o que andas a adiar e, uma vez por semana, a roleta escolhe o que vais fazer. Dá para usar sozinho, a dois ou com a casa toda.",
+        "desc2": "Os desafios acumulam-se até alguém os dar por feitos, e o histórico mostra quem despachou o quê."
       }
     },
     "contact": {
@@ -216,6 +221,11 @@
         "title": "Recap",
         "desc1": "Export a WhatsApp chat and see who writes the most, what time you talk and which emojis you use. You can look at the whole chat or year by year.",
         "desc2": "Works for one-to-one chats and groups. Groups get awards, like who replies fastest or who writes in the middle of the night."
+      },
+      "roleta": {
+        "title": "Roleta da Procrastinação",
+        "desc1": "Gather the things you keep putting off and, once a week, the wheel picks what you'll do. Use it on your own, as a couple or with the whole house.",
+        "desc2": "Challenges pile up until someone marks them done, and the history shows who got through what."
       }
     },
     "contact": {
@@ -330,6 +340,11 @@
         "title": "Recap",
         "desc1": "Tu exportes une conversation WhatsApp et tu vois qui écrit le plus, à quelle heure vous parlez et quels emojis vous utilisez. On peut voir toute la conversation ou année par année.",
         "desc2": "Ça marche pour les conversations à deux et les groupes. Dans les groupes, il y a des prix, comme qui répond le plus vite ou qui écrit en pleine nuit."
+      },
+      "roleta": {
+        "title": "Roleta da Procrastinação",
+        "desc1": "Tu réunis ce que tu repousses sans cesse et, une fois par semaine, la roue choisit ce que tu vas faire. Seul, à deux ou avec toute la maison.",
+        "desc2": "Les défis s'accumulent jusqu'à ce que quelqu'un les termine, et l'historique montre qui a fait quoi."
       }
     },
     "contact": {
