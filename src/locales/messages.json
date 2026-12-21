@@ -81,18 +81,18 @@
       "tictactoe": {
         "title": "TIC-TAC-TOE",
         "play": "Jogar",
-        "desc1": "O jogo do galo no navegador, para duas pessoas num tabuleiro 3×3.",
-        "desc2": "Deteta sozinho vitórias e empates e recomeça a partida. O foco esteve numa interface simples e clara, junto com a lógica do jogo."
+        "desc1": "Jogo do galo para duas pessoas ou contra o computador, com três níveis. No Difícil o computador nunca perde.",
+        "desc2": "Guarda os nomes e o placar, deixa desfazer a última jogada e realça a linha que ganhou."
       },
       "timer": {
         "title": "Timer",
         "try": "Experimentar",
-        "desc": "Uma aplicação web que junta três ferramentas do dia a dia: cronómetro, relógio em tempo real e temporizador personalizável."
+        "desc": "Temporizador, cronómetro com voltas e relógio de várias cidades, numa página só. Toca no fim, abre em ecrã inteiro e tem modo escuro."
       },
       "weather": {
         "title": "Weather",
         "open": "Ver Projeto",
-        "desc": "Uma aplicação web de meteorologia que permite consultar as condições climáticas atuais e previsões para qualquer cidade, com uma interface simples e intuitiva."
+        "desc": "Procuras uma cidade e vês o tempo agora, as próximas horas e os próximos seis dias. Cada dia abre com a temperatura e a chuva de três em três horas."
       },
       "cafora": {
         "title": "cá fora.",
@@ -109,8 +109,8 @@
       "wrapped": {
         "title": "WrappedZap",
         "open": "Ver Projeto",
-        "desc1": "Gera uma retrospectiva geral do teu WhatsApp! Visualiza estatísticas e gráficos interativos sobre as tuas conversas de forma divertida.",
-        "desc2": "Os teus dados do WhatsApp são processados 100% localmente no navegador, garantindo total privacidade.",
+        "desc1": "Carregas a conversa exportada do WhatsApp e ficas com o resumo do ano: quem escreve mais, a que horas, os emojis mais usados e os prémios do grupo.",
+        "desc2": "A conversa é lida no navegador e não é enviada para lado nenhum. Dá para conversas a dois e para grupos, exportadas do Android ou do iPhone.",
         "coming": "Em breve"
       },
       "subtitle": "Alguns projetos pessoais que desenvolvi"
@@ -206,18 +206,18 @@
       "tictactoe": {
         "title": "TIC-TAC-TOE",
         "play": "Play",
-        "desc1": "Tic-tac-toe in the browser, for two players on a 3×3 board.",
-        "desc2": "It detects wins and draws on its own and restarts the game. The focus was a simple, clear interface alongside the game logic."
+        "desc1": "Tic-tac-toe for two people or against the computer, with three levels. On Hard the computer never loses.",
+        "desc2": "Keeps the names and the score, lets you undo the last move and highlights the winning line."
       },
       "timer": {
         "title": "Timer",
         "try": "Try it",
-        "desc": "This project is an interactive web app that brings together three essential daily tools: stopwatch, real-time clock and a customizable timer."
+        "desc": "Timer, stopwatch with laps and a clock for several cities, on a single page. Rings at the end, goes full screen and has a dark mode."
       },
       "weather": {
         "title": "Weather",
         "open": "View Project",
-        "desc": "A weather web app that allows you to check current weather conditions and forecasts for any city, with a simple and intuitive interface."
+        "desc": "Search a city and see the weather now, the next hours and the next six days. Each day opens with temperature and rain every three hours."
       },
       "cafora": {
         "title": "cá fora.",
@@ -234,8 +234,8 @@
       "wrapped": {
         "title": "WrappedZap",
         "open": "View Project",
-        "desc1": "Generate a complete WhatsApp retrospective! Visualize statistics and interactive charts about your conversations in a fun way.",
-        "desc2": "Your WhatsApp data is processed 100% locally in your browser, ensuring total privacy.",
+        "desc1": "Upload a chat exported from WhatsApp and get the year in review: who writes the most, at what time, the favourite emojis and the group awards.",
+        "desc2": "The chat is read in the browser and never sent anywhere. Works with one to one chats and groups, exported from Android or iPhone.",
         "coming": "Coming soon"
       },
       "subtitle": "Some personal projects I've developed"
@@ -331,18 +331,18 @@
       "tictactoe": {
         "title": "TIC-TAC-TOE",
         "play": "Jouer",
-        "desc1": "Le morpion dans le navigateur, pour deux joueurs sur une grille 3×3.",
-        "desc2": "Il détecte seul les victoires et les matchs nuls et relance la partie. L'accent a été mis sur une interface simple et claire, avec la logique du jeu."
+        "desc1": "Le morpion à deux ou contre l'ordinateur, avec trois niveaux. En Difficile, l'ordinateur ne perd jamais.",
+        "desc2": "Garde les noms et le score, permet d’annuler le dernier coup et met en évidence la ligne gagnante."
       },
       "timer": {
         "title": "Minuteur",
         "try": "Essayer",
-        "desc": "Ce projet est une application web interactive qui réunit trois outils essentiels du quotidien : chronomètre, horloge en temps réel et minuteur personnalisable."
+        "desc": "Minuteur, chronomètre avec tours et horloge de plusieurs villes, sur une seule page. Sonne à la fin, passe en plein écran et a un mode sombre."
       },
       "weather": {
         "title": "Météo",
         "open": "Voir le Projet",
-        "desc": "Une application web météo qui permet de consulter les conditions climatiques actuelles et les prévisions pour n'importe quelle ville, avec une interface simple et intuitive."
+        "desc": "Cherchez une ville et voyez la météo maintenant, les prochaines heures et les six prochains jours. Chaque jour s'ouvre avec la température et la pluie toutes les trois heures."
       },
       "cafora": {
         "title": "cá fora.",
@@ -359,8 +359,8 @@
       "wrapped": {
         "title": "WrappedZap",
         "open": "Voir le Projet",
-        "desc1": "Générez une rétrospective complète de votre WhatsApp ! Visualisez des statistiques et des graphiques interactifs sur vos conversations de manière ludique.",
-        "desc2": "Vos données WhatsApp sont traitées 100% localement dans votre navigateur, garantissant une confidentialité totale.",
+        "desc1": "Importez une conversation exportée de WhatsApp et obtenez le bilan de l'année : qui écrit le plus, à quelle heure, les emojis préférés et les prix du groupe.",
+        "desc2": "La conversation est lue dans le navigateur et n'est envoyée nulle part. Fonctionne avec les conversations à deux et les groupes, exportées depuis Android ou iPhone.",
         "coming": "Bientôt disponible"
       },
       "subtitle": "Quelques projets personnels que j'ai développés"

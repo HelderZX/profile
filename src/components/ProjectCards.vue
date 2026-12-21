@@ -121,12 +121,15 @@ import weatherLogo from '@/images/weather/logo.svg'
 
 import mmScreen1 from '@/images/map-mind/screen1.jpeg'
 import mmScreen2 from '@/images/map-mind/screen2.jpeg'
-import ttScreen1 from '@/images/tic-tac-toe/screen1.png'
-import ttScreen2 from '@/images/tic-tac-toe/screen2.png'
-import tmScreen1 from '@/images/timer/screen1.png'
-import tmScreen2 from '@/images/timer/screen2.png'
-import tmScreen3 from '@/images/timer/screen3.png'
-import wtScreen1 from '@/images/weather/screen1.png'
+import ttScreen1 from '@/images/tic-tac-toe/screen1.jpeg'
+import ttScreen2 from '@/images/tic-tac-toe/screen2.jpeg'
+import ttScreen3 from '@/images/tic-tac-toe/screen3.jpeg'
+import tmScreen1 from '@/images/timer/screen1.jpeg'
+import tmScreen2 from '@/images/timer/screen2.jpeg'
+import tmScreen3 from '@/images/timer/screen3.jpeg'
+import wtScreen1 from '@/images/weather/screen1.jpeg'
+import wtScreen2 from '@/images/weather/screen2.jpeg'
+import wtScreen3 from '@/images/weather/screen3.jpeg'
 
 // cá fora. (Lisbon cultural guide)
 import caforaLogo from '@/images/cafora/logo.png'
@@ -238,7 +241,7 @@ const projects = computed(() => [
     liveUrl: 'https://helderzx.github.io/tic-tac-toe/',
     githubUrl: 'https://github.com/HelderZX/tic-tac-toe',
     actionLabel: t('project.tictactoe.play'),
-    screens: [{ src: ttScreen1 }, { src: ttScreen2 }],
+    screens: [{ src: ttScreen1 }, { src: ttScreen2 }, { src: ttScreen3 }],
   },
   {
     id: 'timer',
@@ -258,7 +261,7 @@ const projects = computed(() => [
     liveUrl: 'https://weather.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/weather',
     actionLabel: t('project.weather.open'),
-    screens: [{ src: wtScreen1 }],
+    screens: [{ src: wtScreen1 }, { src: wtScreen2 }, { src: wtScreen3 }],
   },
 ])
 
