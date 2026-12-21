@@ -54,15 +54,18 @@
       }
     },
     "project": {
+      "subtitle": "Alguns projetos pessoais que desenvolvi",
+      "open": "Abrir",
+      "details": "Detalhes",
+      "more": "Mais projetos",
+      "close": "Fechar",
       "mapmind": {
-        "title": "MAP MIND",
-        "open": "Ver Projeto",
+        "title": "MapMind",
         "desc1": "Jogo de geografia: lê o nome do país e encontra-o no mapa-mundo.",
         "desc2": "Seis modos de jogo, do contrarrelógio às silhuetas, e um desafio novo todos os dias, igual para toda a gente. No site e na app Android."
       },
       "tutubaroes": {
         "title": "Tutubarões",
-        "open": "Ver o site",
         "desc1": "Mergulha da superfície até mais de mil metros e conhece 30 tubarões à profundidade onde vivem.",
         "desc2": "Cada tubarão tem tamanho, estado de conservação e curiosidades verificadas, com uma comparação à escala de uma pessoa e um quiz de verdadeiro ou falso. Feito em HTML, CSS e JavaScript, sem bibliotecas."
       },
@@ -80,40 +83,34 @@
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "play": "Jogar",
         "desc1": "Jogo do galo para duas pessoas ou contra o computador, com três níveis. No Difícil o computador nunca perde.",
         "desc2": "Guarda os nomes e o placar, deixa desfazer a última jogada e realça a linha que ganhou."
       },
       "timer": {
         "title": "Timer",
-        "try": "Experimentar",
         "desc": "Temporizador, cronómetro com voltas e relógio de várias cidades, numa página só. Toca no fim, abre em ecrã inteiro e tem modo escuro."
       },
       "weather": {
         "title": "Weather",
-        "open": "Ver Projeto",
         "desc": "Procuras uma cidade e vês o tempo agora, as próximas horas e os próximos seis dias. Cada dia abre com a temperatura e a chuva de três em três horas."
       },
       "cafora": {
         "title": "cá fora.",
-        "open": "Ver o site",
+        "server": "Servidor próprio",
         "desc1": "Guia cultural de Lisboa: a agenda da semana (concertos, exposições, teatro, cinema), mais de 1600 lugares no mapa e um planeador que monta o dia com horas e caminhos.",
         "desc2": "Nuxt, Vue e Postgres num servidor próprio (Hetzner, Docker, Caddy), com entrada pela Google, emails, curadoria assistida por IA e o site todo em português e inglês."
       },
       "temporeal": {
         "title": "Tempo Real",
-        "open": "Ver o site",
         "desc1": "Transportes de Lisboa e do Porto em tempo real: mapa com as paragens, próximas partidas, traçado das linhas e a posição dos veículos ao vivo.",
         "desc2": "Junta sete empresas (Carris Metropolitana, Carris, Metro de Lisboa, CP, Fertagus, Metro do Porto e STCP) e sugere trajetos com uma mudança. App web instalável, feita em SvelteKit e MapLibre."
       },
       "wrapped": {
         "title": "WrappedZap",
-        "open": "Ver Projeto",
-        "desc1": "Carregas a conversa exportada do WhatsApp e ficas com o resumo do ano: quem escreve mais, a que horas, os emojis mais usados e os prémios do grupo.",
+        "desc1": "Carregas a conversa exportada do WhatsApp e ficas com o resumo da conversa inteira ou de cada ano: quem escreve mais, a que horas, os emojis mais usados e os prémios do grupo.",
         "desc2": "A conversa é lida no navegador e não é enviada para lado nenhum. Dá para conversas a dois e para grupos, exportadas do Android ou do iPhone.",
         "coming": "Em breve"
-      },
-      "subtitle": "Alguns projetos pessoais que desenvolvi"
+      }
     },
     "contact": {
       "name_placeholder": "Nome",
@@ -179,15 +176,18 @@
       }
     },
     "project": {
+      "subtitle": "Some personal projects I've developed",
+      "open": "Open",
+      "details": "Details",
+      "more": "More projects",
+      "close": "Close",
       "mapmind": {
-        "title": "MAP MIND",
-        "open": "View Project",
+        "title": "MapMind",
         "desc1": "A geography game: read the country's name and find it on the world map.",
         "desc2": "Six game modes, from time attack to silhouettes, and a new daily challenge that is the same for everyone. On the web and as an Android app."
       },
       "tutubaroes": {
         "title": "Tutubarões",
-        "open": "Visit the site",
         "desc1": "Dive from the surface to over a thousand metres and meet 30 sharks at the depth where they live.",
         "desc2": "Each shark has its size, conservation status and fact-checked trivia, with a size comparison next to a person and a true-or-false quiz. Built with plain HTML, CSS and JavaScript."
       },
@@ -205,40 +205,34 @@
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "play": "Play",
         "desc1": "Tic-tac-toe for two people or against the computer, with three levels. On Hard the computer never loses.",
         "desc2": "Keeps the names and the score, lets you undo the last move and highlights the winning line."
       },
       "timer": {
         "title": "Timer",
-        "try": "Try it",
         "desc": "Timer, stopwatch with laps and a clock for several cities, on a single page. Rings at the end, goes full screen and has a dark mode."
       },
       "weather": {
         "title": "Weather",
-        "open": "View Project",
         "desc": "Search a city and see the weather now, the next hours and the next six days. Each day opens with temperature and rain every three hours."
       },
       "cafora": {
         "title": "cá fora.",
-        "open": "Visit the site",
+        "server": "Self-hosted",
         "desc1": "A cultural guide to Lisbon: the week's listings (concerts, exhibitions, theatre, cinema), over 1600 places on the map and a planner that builds your day with times and routes.",
         "desc2": "Nuxt, Vue and Postgres on its own server (Hetzner, Docker, Caddy), with Google sign-in, email, AI-assisted curation and the whole site in Portuguese and English."
       },
       "temporeal": {
         "title": "Tempo Real",
-        "open": "Visit the site",
         "desc1": "Real-time public transport for Lisbon and Porto: a map of stops, next departures, line routes and live vehicle positions.",
         "desc2": "It brings together seven operators (Carris Metropolitana, Carris, Lisbon Metro, CP, Fertagus, Porto Metro and STCP) and suggests trips with one change. An installable web app built with SvelteKit and MapLibre."
       },
       "wrapped": {
         "title": "WrappedZap",
-        "open": "View Project",
-        "desc1": "Upload a chat exported from WhatsApp and get the year in review: who writes the most, at what time, the favourite emojis and the group awards.",
+        "desc1": "Upload a chat exported from WhatsApp and get a summary of the whole chat or of each year: who writes the most, at what time, the favourite emojis and the group awards.",
         "desc2": "The chat is read in the browser and never sent anywhere. Works with one to one chats and groups, exported from Android or iPhone.",
         "coming": "Coming soon"
-      },
-      "subtitle": "Some personal projects I've developed"
+      }
     },
     "contact": {
       "name_placeholder": "Name",
@@ -304,15 +298,18 @@
       }
     },
     "project": {
+      "subtitle": "Quelques projets personnels que j'ai développés",
+      "open": "Ouvrir",
+      "details": "Détails",
+      "more": "Autres projets",
+      "close": "Fermer",
       "mapmind": {
-        "title": "MAP MIND",
-        "open": "Voir le Projet",
+        "title": "MapMind",
         "desc1": "Un jeu de géographie : lis le nom du pays et trouve-le sur la carte du monde.",
         "desc2": "Six modes de jeu, du contre-la-montre aux silhouettes, et un nouveau défi chaque jour, le même pour tout le monde. Sur le web et en application Android."
       },
       "tutubaroes": {
         "title": "Tutubarões",
-        "open": "Voir le site",
         "desc1": "Plonge de la surface à plus de mille mètres et découvre 30 requins à la profondeur où ils vivent.",
         "desc2": "Chaque requin a sa taille, son statut de conservation et des anecdotes vérifiées, avec une comparaison à l'échelle d'une personne et un quiz vrai ou faux. Fait en HTML, CSS et JavaScript, sans bibliothèques."
       },
@@ -330,40 +327,34 @@
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "play": "Jouer",
         "desc1": "Le morpion à deux ou contre l'ordinateur, avec trois niveaux. En Difficile, l'ordinateur ne perd jamais.",
         "desc2": "Garde les noms et le score, permet d’annuler le dernier coup et met en évidence la ligne gagnante."
       },
       "timer": {
         "title": "Minuteur",
-        "try": "Essayer",
         "desc": "Minuteur, chronomètre avec tours et horloge de plusieurs villes, sur une seule page. Sonne à la fin, passe en plein écran et a un mode sombre."
       },
       "weather": {
         "title": "Météo",
-        "open": "Voir le Projet",
         "desc": "Cherchez une ville et voyez la météo maintenant, les prochaines heures et les six prochains jours. Chaque jour s'ouvre avec la température et la pluie toutes les trois heures."
       },
       "cafora": {
         "title": "cá fora.",
-        "open": "Voir le site",
+        "server": "Auto-hébergé",
         "desc1": "Un guide culturel de Lisbonne : l'agenda de la semaine (concerts, expositions, théâtre, cinéma), plus de 1600 lieux sur la carte et un planificateur qui organise la journée avec horaires et trajets.",
         "desc2": "Nuxt, Vue et Postgres sur son propre serveur (Hetzner, Docker, Caddy), avec connexion Google, e-mails, curation assistée par IA et tout le site en portugais et en anglais."
       },
       "temporeal": {
         "title": "Tempo Real",
-        "open": "Voir le site",
         "desc1": "Les transports de Lisbonne et de Porto en temps réel : carte des arrêts, prochains départs, tracé des lignes et position des véhicules en direct.",
         "desc2": "Réunit sept opérateurs (Carris Metropolitana, Carris, Métro de Lisbonne, CP, Fertagus, Métro de Porto et STCP) et propose des trajets avec une correspondance. Application web installable, faite avec SvelteKit et MapLibre."
       },
       "wrapped": {
         "title": "WrappedZap",
-        "open": "Voir le Projet",
-        "desc1": "Importez une conversation exportée de WhatsApp et obtenez le bilan de l'année : qui écrit le plus, à quelle heure, les emojis préférés et les prix du groupe.",
+        "desc1": "Importez une conversation exportée de WhatsApp et obtenez le bilan de toute la conversation ou de chaque année : qui écrit le plus, à quelle heure, les emojis préférés et les prix du groupe.",
         "desc2": "La conversation est lue dans le navigateur et n'est envoyée nulle part. Fonctionne avec les conversations à deux et les groupes, exportées depuis Android ou iPhone.",
         "coming": "Bientôt disponible"
-      },
-      "subtitle": "Quelques projets personnels que j'ai développés"
+      }
     },
     "contact": {
       "name_placeholder": "Nom",
