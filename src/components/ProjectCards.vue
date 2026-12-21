@@ -115,8 +115,8 @@ import Carousel from 'primevue/carousel'
 
 
 import mapMindLogo from '@/images/map-mind/logo.svg'
-import ticTacToeLogo from '@/images/tic-tac-toe/logo.png'
-import timerLogo from '@/images/timer/logo3.svg'
+import ticTacToeLogo from '@/images/tic-tac-toe/logo.svg'
+import timerLogo from '@/images/timer/logo.svg'
 import weatherLogo from '@/images/weather/logo.svg'
 
 import mmScreen1 from '@/images/map-mind/screen1.jpeg'
