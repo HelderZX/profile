@@ -20,6 +20,16 @@
 
             <div class="info-item">
               <div class="info-icon">
+                <i class="pi pi-linkedin"></i>
+              </div>
+              <div>
+                <p class="info-label">LinkedIn</p>
+                <a href="https://www.linkedin.com/in/h%C3%A9lder-andrade-296127221/" target="_blank" rel="noopener" class="info-value info-link">Hélder Andrade</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon">
                 <i class="pi pi-github"></i>
               </div>
               <div>

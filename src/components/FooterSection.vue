@@ -4,24 +4,27 @@
       <div class="footer-top">
         <div class="footer-brand">
           <h3 class="footer-name">Helder Andrade</h3>
-          <p class="footer-tagline">Developer</p>
+          <p class="footer-tagline">{{ t('footer.role') }}</p>
         </div>
         <div class="footer-links">
-          <a href="#profile">Perfil</a>
-          <a href="#technologies">Tecnologias</a>
-          <a href="#projects">Projetos</a>
-          <a href="#experiences">Experiência</a>
-          <a href="#contact">Contacto</a>
+          <a href="#profile">{{ t('nav.profile') }}</a>
+          <a href="#technologies">{{ t('nav.technologies') }}</a>
+          <a href="#projects">{{ t('nav.projects') }}</a>
+          <a href="#experiences">{{ t('nav.experiences') }}</a>
+          <a href="#contact" class="footer-contact">{{ t('sections.contact').toLowerCase() }}</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <p class="m-0">&copy; {{ currentYear }} Helder Andrade. All rights reserved.</p>
+        <p class="m-0">&copy; {{ currentYear }} Helder Andrade. {{ t('footer.rights') }}</p>
       </div>
     </div>
   </footer>
 </template>
 
 <script setup>
+import { useI18n } from 'vue-i18n'
+
+const { t } = useI18n()
 const currentYear = new Date().getFullYear()
 </script>
 
@@ -68,6 +71,10 @@ const currentYear = new Date().getFullYear()
   font-size: 0.85rem;
   color: #666;
   transition: color 0.2s;
+}
+
+.footer-contact {
+  text-transform: capitalize;
 }
 
 .footer-links a:hover {

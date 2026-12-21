@@ -57,7 +57,6 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
-const currentYear = new Date().getFullYear()
 
 const educationEvents = computed(() => [
   {
@@ -74,18 +73,8 @@ const educationEvents = computed(() => [
 
 const experienceEvents = computed(() => [
   {
-    title: t('work.polissistemas.name'),
-    period: '2022 → 2023',
-    subtitle: t('work.polissistemas.role'),
-    details: [
-      { bold: '', text: t('work.polissistemas.desc1') },
-      { bold: t('work.polissistemas.admin'), text: t('work.polissistemas.admin_desc') },
-      { bold: '', text: t('work.polissistemas.monitoring') },
-    ],
-  },
-  {
     title: t('work.controlink.name'),
-    period: `2023 → ${currentYear}`,
+    period: `2023 → ${t('work.present')}`,
     subtitle: t('work.controlink.role'),
     current: true,
     details: [
@@ -94,6 +83,16 @@ const experienceEvents = computed(() => [
       { bold: t('work.controlink.features'), text: t('work.controlink.features_desc') },
       { bold: '', text: t('work.controlink.servers') },
       { bold: '', text: t('work.controlink.meetings') },
+    ],
+  },
+  {
+    title: t('work.polisistemas.name'),
+    period: '2022 → 2023',
+    subtitle: t('work.polisistemas.role'),
+    details: [
+      { bold: '', text: t('work.polisistemas.desc1') },
+      { bold: t('work.polisistemas.admin'), text: t('work.polisistemas.admin_desc') },
+      { bold: '', text: t('work.polisistemas.monitoring') },
     ],
   },
 ])

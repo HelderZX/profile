@@ -4,7 +4,7 @@
       <h2 class="section-title text-center">
         {{ t('sections.technologies') }}
       </h2>
-      <p class="section-subtitle text-center mb-5">Ferramentas e linguagens que utilizo no dia a dia</p>
+      <p class="section-subtitle text-center mb-5">{{ t('sections.technologies_subtitle') }}</p>
 
       <div class="tech-grid">
         <div v-for="tech in technologies" :key="tech.name" class="tech-item">

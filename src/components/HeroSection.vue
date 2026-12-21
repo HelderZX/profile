@@ -44,8 +44,6 @@
             <p class="hero-role m-0 mt-2"><span class="hero-role-text">{{ displayedText }}</span><span class="hero-cursor">|</span></p>
           </div>
 
-          <p class="hero-desc m-0 line-height-3">{{ t('intro.description') }}</p>
-
           <div class="flex gap-3 flex-wrap">
             <a href="#contact">
               <Button :label="t('sections.contact')" icon="pi pi-envelope" />
@@ -56,6 +54,9 @@
           </div>
 
           <div class="flex gap-3 mt-2">
+            <a href="https://www.linkedin.com/in/h%C3%A9lder-andrade-296127221/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <i class="pi pi-linkedin"></i>
+            </a>
             <a href="https://www.instagram.com/helder_andrade12/" target="_blank" class="social-link">
               <i class="pi pi-instagram"></i>
             </a>
@@ -225,12 +226,6 @@ onUnmounted(() => clearTimeout(timeout))
   50% { opacity: 0; }
 }
 
-.hero-desc {
-  font-size: 0.95rem;
-  color: #aaa;
-  max-width: 440px;
-}
-
 .social-link {
   display: flex;
   align-items: center;
@@ -324,9 +319,6 @@ onUnmounted(() => clearTimeout(timeout))
     align-items: center;
     padding-top: 0;
     padding-bottom: 0;
-  }
-  .hero-desc {
-    max-width: 100%;
   }
   .hero-photo-wrapper {
     display: none;

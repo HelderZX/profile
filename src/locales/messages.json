@@ -1,5 +1,9 @@
 {
   "pt": {
+    "footer": {
+      "role": "Programador full-stack",
+      "rights": "Todos os direitos reservados."
+    },
     "nav": {
       "profile": "Perfil",
       "technologies": "Tecnologias",
@@ -11,11 +15,9 @@
       "hello": "Olá,",
       "name": "Sou o Helder"
     },
-    "intro": {
-      "description": "Um programador a desbravar o mundo do front e do back-end para criar experiências digitais cativantes."
-    },
-    "habilities": ["Front-end", "Back-end", "Games"],
+    "habilities": ["Programador full-stack", "Front-end", "Back-end"],
     "sections": {
+      "technologies_subtitle": "Ferramentas e linguagens que utilizo no dia a dia",
       "technologies": "TECNOLOGIAS",
       "projects": "PROJETOS",
       "education": "EDUCAÇÃO",
@@ -33,8 +35,9 @@
       "final_project_desc": "desenvolvimento de jogo 2D em GameMaker."
     },
     "work": {
-      "polissistemas": {
-        "name": "Polissistemas",
+      "present": "Presente",
+      "polisistemas": {
+        "name": "Polisistemas",
         "role": "Técnico de Equipamentos de Escritório",
         "desc1": "Instalação e manutenção de impressoras e computadores.",
         "admin": "Apoio administrativo:",
@@ -44,7 +47,7 @@
       "controlink": {
         "name": "Controlink",
         "role": "Programador",
-        "desc": "Desenvolvimento e manutenção do Portal Cashmatic e do sistema da Goldsuisse.",
+        "desc": "Desenvolvimento full-stack de aplicações de gestão empresarial para clientes de vários setores.",
         "technologies": "Tecnologias:",
         "technologies_desc": "Laravel, JavaScript, jQuery, HTML, CSS, Bootstrap, Firebase, utilização de Git/GitHub em equipa.",
         "features": "Funcionalidades:",
@@ -91,7 +94,7 @@
         "title": "cá fora.",
         "server": "Servidor próprio",
         "desc1": "Agenda cultural de Lisboa, com os concertos, exposições, peças e filmes da semana e mais de 1600 sítios no mapa.",
-        "desc2": "Escolhes o que queres ver e o planeador arruma o dia, com as horas e o caminho de um sítio para o outro. O site está em português e inglês."
+        "desc2": "Filtras por dia, preço ou bairro, guardas o que te interessa e convidas quem queres levar. O site está em português e inglês."
       },
       "temporeal": {
         "title": "Tempo Real",
@@ -119,6 +122,10 @@
     }
   },
   "en": {
+    "footer": {
+      "role": "Full-stack developer",
+      "rights": "All rights reserved."
+    },
     "nav": {
       "profile": "Profile",
       "technologies": "Technologies",
@@ -130,11 +137,9 @@
       "hello": "Hello,",
       "name": "I'm Helder"
     },
-    "intro": {
-      "description": "A developer exploring both front-end and back-end to craft engaging digital experiences."
-    },
-    "habilities": ["Front-end", "Back-end", "Games"],
+    "habilities": ["Full-stack developer", "Front-end", "Back-end"],
     "sections": {
+      "technologies_subtitle": "Tools and languages I use every day",
       "technologies": "TECHNOLOGIES",
       "projects": "PROJECTS",
       "education": "EDUCATION",
@@ -152,8 +157,9 @@
       "final_project_desc": "development of a 2D game in GameMaker."
     },
     "work": {
-      "polissistemas": {
-        "name": "Polissistemas",
+      "present": "Present",
+      "polisistemas": {
+        "name": "Polisistemas",
         "role": "Office Equipment Technician",
         "desc1": "Installation and maintenance of printers and computers.",
         "admin": "Administrative support:",
@@ -163,7 +169,7 @@
       "controlink": {
         "name": "Controlink",
         "role": "Programmer",
-        "desc": "Development and maintenance of the Cashmatic Portal and the Goldsuisse system.",
+        "desc": "Full-stack development of business management applications for clients in several sectors.",
         "technologies": "Technologies:",
         "technologies_desc": "Laravel, JavaScript, jQuery, HTML, CSS, Bootstrap, Firebase, using Git/GitHub in a team.",
         "features": "Features:",
@@ -210,7 +216,7 @@
         "title": "cá fora.",
         "server": "Self-hosted",
         "desc1": "A cultural guide to Lisbon, with the week's concerts, exhibitions, plays and films, and over 1600 places on the map.",
-        "desc2": "Pick what you want to see and the planner sorts out the day, with times and how to get from one place to the next. The site is in Portuguese and English."
+        "desc2": "Filter by day, price or neighbourhood, save what interests you and invite whoever you want to bring. The site is in Portuguese and English."
       },
       "temporeal": {
         "title": "Tempo Real",
@@ -238,6 +244,10 @@
     }
   },
   "fr": {
+    "footer": {
+      "role": "Développeur full-stack",
+      "rights": "Tous droits réservés."
+    },
     "nav": {
       "profile": "Profil",
       "technologies": "Technologies",
@@ -249,11 +259,9 @@
       "hello": "Bonjour,",
       "name": "Je suis Helder"
     },
-    "intro": {
-      "description": "Un développeur explorant le front-end et le back-end pour créer des expériences numériques captivantes."
-    },
-    "habilities": ["Front-end", "Back-end", "Jeux"],
+    "habilities": ["Développeur full-stack", "Front-end", "Back-end"],
     "sections": {
+      "technologies_subtitle": "Les outils et langages que j'utilise au quotidien",
       "technologies": "TECHNOLOGIES",
       "projects": "PROJETS",
       "education": "ÉDUCATION",
@@ -271,8 +279,9 @@
       "final_project_desc": "développement d'un jeu 2D avec GameMaker."
     },
     "work": {
-      "polissistemas": {
-        "name": "Polissistemas",
+      "present": "Aujourd'hui",
+      "polisistemas": {
+        "name": "Polisistemas",
         "role": "Technicien d'Équipements de Bureau",
         "desc1": "Installation et maintenance d'imprimantes et d'ordinateurs.",
         "admin": "Support administratif :",
@@ -282,7 +291,7 @@
       "controlink": {
         "name": "Controlink",
         "role": "Programmeur",
-        "desc": "Développement et maintenance du Portail Cashmatic et du système Goldsuisse.",
+        "desc": "Développement full-stack d'applications de gestion d'entreprise pour des clients de plusieurs secteurs.",
         "technologies": "Technologies :",
         "technologies_desc": "Laravel, JavaScript, jQuery, HTML, CSS, Bootstrap, Firebase, utilisation de Git/GitHub en équipe.",
         "features": "Fonctionnalités :",
@@ -329,7 +338,7 @@
         "title": "cá fora.",
         "server": "Auto-hébergé",
         "desc1": "L'agenda culturel de Lisbonne, avec les concerts, expositions, pièces et films de la semaine, et plus de 1600 lieux sur la carte.",
-        "desc2": "Tu choisis ce que tu veux voir et le planificateur organise la journée, avec les horaires et le chemin d'un lieu à l'autre. Le site est en portugais et en anglais."
+        "desc2": "Tu filtres par jour, prix ou quartier, tu gardes ce qui t'intéresse et tu invites qui tu veux. Le site est en portugais et en anglais."
       },
       "temporeal": {
         "title": "Tempo Real",

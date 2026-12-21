@@ -41,6 +41,7 @@ const menuItems = computed(() => [
 
 function changeLanguage() {
   locale.value = currentLocale.value
+  document.documentElement.lang = currentLocale.value
   localStorage.setItem('locale', currentLocale.value)
 }
 
