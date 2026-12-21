@@ -80,7 +80,8 @@
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "desc": "Jogo do galo a dois ou contra o computador, em três níveis."
+        "desc1": "Jogo do galo com oito modos, a dois ou contra o computador, com cinco níveis e perfil.",
+        "desc2": "Joga-se no browser e também existe como app nativa para Android, em React Native."
       },
       "timer": {
         "title": "Timer",
@@ -202,7 +203,8 @@
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "desc": "Tic-tac-toe for two players or against the computer, at three levels."
+        "desc1": "Tic-tac-toe with eight modes, for two players or against the computer, with five levels and a player profile.",
+        "desc2": "It runs in the browser and also exists as a native Android app, built with React Native."
       },
       "timer": {
         "title": "Timer",
@@ -324,7 +326,8 @@
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "desc": "Le morpion à deux ou contre l'ordinateur, sur trois niveaux."
+        "desc1": "Le morpion en huit modes, à deux ou contre l'ordinateur, avec cinq niveaux et un profil.",
+        "desc2": "Il se joue dans le navigateur et existe aussi en application Android native, en React Native."
       },
       "timer": {
         "title": "Minuteur",
