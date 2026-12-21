@@ -61,55 +61,47 @@
       "close": "Fechar",
       "mapmind": {
         "title": "MapMind",
-        "desc1": "Jogo de geografia: lê o nome do país e encontra-o no mapa-mundo.",
-        "desc2": "Seis modos de jogo, do contrarrelógio às silhuetas, e um desafio novo todos os dias, igual para toda a gente. No site e na app Android."
+        "desc1": "Aparece o nome de um país e tens de o encontrar no mapa.",
+        "desc2": "Há seis maneiras de jogar e um desafio por dia, igual para toda a gente. Joga-se no site ou na app Android."
       },
       "tutubaroes": {
         "title": "Tutubarões",
-        "desc1": "Mergulha da superfície até mais de mil metros e conhece 30 tubarões à profundidade onde vivem.",
-        "desc2": "Cada tubarão tem tamanho, estado de conservação e curiosidades verificadas, com uma comparação à escala de uma pessoa e um quiz de verdadeiro ou falso. Feito em HTML, CSS e JavaScript, sem bibliotecas."
+        "desc1": "Desces da superfície do mar até mais de mil metros de profundidade e vais encontrando 30 tubarões, cada um onde costuma viver.",
+        "desc2": "Cada tubarão aparece ao lado de uma pessoa, para se perceber o tamanho, com umas curiosidades. Também há um quiz de verdadeiro ou falso."
       },
       "ciclo": {
         "title": "Ciclo",
         "soon": "Em breve na Play Store",
-        "desc1": "App Android com calendário e lembretes para o anel contraceptivo: avisa a hora de remover e de inserir, e guarda o que já fizeste.",
-        "desc2": "Ajuda para quando algo corre mal, modo discreto nas notificações, tema claro e escuro, em português e inglês. Sem conta e sem internet: tudo fica no telemóvel. Feita em React Native com Expo."
-      },
-      "flappy": {
-        "title": "FLAPPY DUCK",
-        "desc1": "Um jogo inspirado no clássico Flappy Bird, desenvolvido para Android.",
-        "desc2": "O jogador controla um pato que precisa de atravessar obstáculos, testando reflexos e coordenação.",
-        "coming": "Em breve"
+        "desc1": "App Android que avisa quando tirar e voltar a pôr o anel contraceptivo, e guarda as datas.",
+        "desc2": "Se te esqueceres ou alguma coisa correr mal, diz o que fazer. As notificações podem aparecer sem dizer do que são."
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "desc1": "Jogo do galo para duas pessoas ou contra o computador, com três níveis. No Difícil o computador nunca perde.",
-        "desc2": "Guarda os nomes e o placar, deixa desfazer a última jogada e realça a linha que ganhou."
+        "desc": "Jogo do galo a dois ou contra o computador, em três níveis."
       },
       "timer": {
         "title": "Timer",
-        "desc": "Temporizador, cronómetro com voltas e relógio de várias cidades, numa página só. Toca no fim, abre em ecrã inteiro e tem modo escuro."
+        "desc": "Temporizador, cronómetro e relógio de várias cidades na mesma página."
       },
       "weather": {
         "title": "Weather",
-        "desc": "Procuras uma cidade e vês o tempo agora, as próximas horas e os próximos seis dias. Cada dia abre com a temperatura e a chuva de três em três horas."
+        "desc": "Escolhes uma cidade e vês o tempo para hoje e para os próximos seis dias."
       },
       "cafora": {
         "title": "cá fora.",
         "server": "Servidor próprio",
-        "desc1": "Guia cultural de Lisboa: a agenda da semana (concertos, exposições, teatro, cinema), mais de 1600 lugares no mapa e um planeador que monta o dia com horas e caminhos.",
-        "desc2": "Nuxt, Vue e Postgres num servidor próprio (Hetzner, Docker, Caddy), com entrada pela Google, emails, curadoria assistida por IA e o site todo em português e inglês."
+        "desc1": "Agenda cultural de Lisboa, com os concertos, exposições, peças e filmes da semana e mais de 1600 sítios no mapa.",
+        "desc2": "Escolhes o que queres ver e o planeador arruma o dia, com as horas e o caminho de um sítio para o outro. O site está em português e inglês."
       },
       "temporeal": {
         "title": "Tempo Real",
-        "desc1": "Transportes de Lisboa e do Porto em tempo real: mapa com as paragens, próximas partidas, traçado das linhas e a posição dos veículos ao vivo.",
-        "desc2": "Junta sete empresas (Carris Metropolitana, Carris, Metro de Lisboa, CP, Fertagus, Metro do Porto e STCP) e sugere trajetos com uma mudança. App web instalável, feita em SvelteKit e MapLibre."
+        "desc1": "Quando passa o próximo autocarro, metro ou comboio em Lisboa e no Porto, e por onde ele vem agora.",
+        "desc2": "Tem a Carris Metropolitana, a Carris, o Metro de Lisboa, a CP, a Fertagus, o Metro do Porto e a STCP. Também mostra como ir de um sítio a outro e instala-se no telemóvel como uma app."
       },
       "wrapped": {
         "title": "Recap",
-        "desc1": "Carregas a conversa exportada do WhatsApp e ficas com o resumo da conversa inteira ou de cada ano: quem escreve mais, a que horas, os emojis mais usados e os prémios do grupo.",
-        "desc2": "A conversa é lida no navegador e não é enviada para lado nenhum. Dá para conversas a dois e para grupos, exportadas do Android ou do iPhone.",
-        "coming": "Em breve"
+        "desc1": "Exportas uma conversa do WhatsApp e vês quem escreve mais, a que horas falam e que emojis usam. Dá para ver a conversa toda ou ano a ano.",
+        "desc2": "Serve para conversas a dois e para grupos. Nos grupos há prémios, como quem responde mais depressa ou quem escreve de madrugada."
       }
     },
     "contact": {
@@ -183,55 +175,47 @@
       "close": "Close",
       "mapmind": {
         "title": "MapMind",
-        "desc1": "A geography game: read the country's name and find it on the world map.",
-        "desc2": "Six game modes, from time attack to silhouettes, and a new daily challenge that is the same for everyone. On the web and as an Android app."
+        "desc1": "You get the name of a country and have to find it on the map.",
+        "desc2": "There are six ways to play and a daily challenge that's the same for everyone. Play it on the web or in the Android app."
       },
       "tutubaroes": {
         "title": "Tutubarões",
-        "desc1": "Dive from the surface to over a thousand metres and meet 30 sharks at the depth where they live.",
-        "desc2": "Each shark has its size, conservation status and fact-checked trivia, with a size comparison next to a person and a true-or-false quiz. Built with plain HTML, CSS and JavaScript."
+        "desc1": "Dive from the surface down to more than a thousand metres and meet 30 sharks along the way, each one where it usually lives.",
+        "desc2": "Each shark is shown next to a person so you can see its size, with a few facts. There's also a true or false quiz."
       },
       "ciclo": {
         "title": "Ciclo",
         "soon": "Coming soon to Google Play",
-        "desc1": "An Android app with a calendar and reminders for the contraceptive ring: it tells you when to remove and insert it, and keeps a record.",
-        "desc2": "Help for when something goes wrong, a discreet mode for notifications, light and dark themes, in Portuguese and English. No account and no internet: everything stays on the phone. Built with React Native and Expo."
-      },
-      "flappy": {
-        "title": "FLAPPY DUCK",
-        "desc1": "A game inspired by the classic Flappy Bird, developed for Android.",
-        "desc2": "The player controls a duck that must cross obstacles, testing reflexes and coordination.",
-        "coming": "Coming soon"
+        "desc1": "An Android app that reminds you when to take out and put back the contraceptive ring, and keeps track of the dates.",
+        "desc2": "If you forget or something goes wrong, it tells you what to do. Notifications can show up without saying what they're about."
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "desc1": "Tic-tac-toe for two people or against the computer, with three levels. On Hard the computer never loses.",
-        "desc2": "Keeps the names and the score, lets you undo the last move and highlights the winning line."
+        "desc": "Tic-tac-toe for two players or against the computer, at three levels."
       },
       "timer": {
         "title": "Timer",
-        "desc": "Timer, stopwatch with laps and a clock for several cities, on a single page. Rings at the end, goes full screen and has a dark mode."
+        "desc": "A timer, a stopwatch and a world clock on the same page."
       },
       "weather": {
         "title": "Weather",
-        "desc": "Search a city and see the weather now, the next hours and the next six days. Each day opens with temperature and rain every three hours."
+        "desc": "Pick a city and see the weather for today and the next six days."
       },
       "cafora": {
         "title": "cá fora.",
         "server": "Self-hosted",
-        "desc1": "A cultural guide to Lisbon: the week's listings (concerts, exhibitions, theatre, cinema), over 1600 places on the map and a planner that builds your day with times and routes.",
-        "desc2": "Nuxt, Vue and Postgres on its own server (Hetzner, Docker, Caddy), with Google sign-in, email, AI-assisted curation and the whole site in Portuguese and English."
+        "desc1": "A cultural guide to Lisbon, with the week's concerts, exhibitions, plays and films, and over 1600 places on the map.",
+        "desc2": "Pick what you want to see and the planner sorts out the day, with times and how to get from one place to the next. The site is in Portuguese and English."
       },
       "temporeal": {
         "title": "Tempo Real",
-        "desc1": "Real-time public transport for Lisbon and Porto: a map of stops, next departures, line routes and live vehicle positions.",
-        "desc2": "It brings together seven operators (Carris Metropolitana, Carris, Lisbon Metro, CP, Fertagus, Porto Metro and STCP) and suggests trips with one change. An installable web app built with SvelteKit and MapLibre."
+        "desc1": "When the next bus, metro or train is coming in Lisbon and Porto, and where it is right now.",
+        "desc2": "It covers Carris Metropolitana, Carris, Lisbon Metro, CP, Fertagus, Porto Metro and STCP. It also shows how to get from one place to another, and you can install it on your phone like an app."
       },
       "wrapped": {
         "title": "Recap",
-        "desc1": "Upload a chat exported from WhatsApp and get a summary of the whole chat or of each year: who writes the most, at what time, the favourite emojis and the group awards.",
-        "desc2": "The chat is read in the browser and never sent anywhere. Works with one to one chats and groups, exported from Android or iPhone.",
-        "coming": "Coming soon"
+        "desc1": "Export a WhatsApp chat and see who writes the most, what time you talk and which emojis you use. You can look at the whole chat or year by year.",
+        "desc2": "Works for one-to-one chats and groups. Groups get awards, like who replies fastest or who writes in the middle of the night."
       }
     },
     "contact": {
@@ -305,55 +289,47 @@
       "close": "Fermer",
       "mapmind": {
         "title": "MapMind",
-        "desc1": "Un jeu de géographie : lis le nom du pays et trouve-le sur la carte du monde.",
-        "desc2": "Six modes de jeu, du contre-la-montre aux silhouettes, et un nouveau défi chaque jour, le même pour tout le monde. Sur le web et en application Android."
+        "desc1": "Le nom d'un pays apparaît et il faut le trouver sur la carte.",
+        "desc2": "Il y a six façons de jouer et un défi par jour, le même pour tout le monde. On joue sur le site ou dans l'application Android."
       },
       "tutubaroes": {
         "title": "Tutubarões",
-        "desc1": "Plonge de la surface à plus de mille mètres et découvre 30 requins à la profondeur où ils vivent.",
-        "desc2": "Chaque requin a sa taille, son statut de conservation et des anecdotes vérifiées, avec une comparaison à l'échelle d'une personne et un quiz vrai ou faux. Fait en HTML, CSS et JavaScript, sans bibliothèques."
+        "desc1": "Tu descends de la surface jusqu'à plus de mille mètres de profondeur et tu croises 30 requins, chacun là où il vit d'habitude.",
+        "desc2": "Chaque requin apparaît à côté d'une personne, pour voir sa taille, avec quelques anecdotes. Il y a aussi un quiz vrai ou faux."
       },
       "ciclo": {
         "title": "Ciclo",
         "soon": "Bientôt sur Google Play",
-        "desc1": "Une application Android avec calendrier et rappels pour l'anneau contraceptif : elle indique quand le retirer et le remettre, et garde un historique.",
-        "desc2": "Aide en cas d'imprévu, mode discret pour les notifications, thème clair et sombre, en portugais et en anglais. Sans compte et sans internet : tout reste sur le téléphone. Fait avec React Native et Expo."
-      },
-      "flappy": {
-        "title": "FLAPPY DUCK",
-        "desc1": "Un jeu inspiré du classique Flappy Bird, développé pour Android.",
-        "desc2": "Le joueur contrôle un canard qui doit traverser des obstacles, testant ses réflexes et sa coordination.",
-        "coming": "Bientôt disponible"
+        "desc1": "Une application Android qui rappelle quand retirer et remettre l'anneau contraceptif, et garde les dates.",
+        "desc2": "Si tu oublies ou si quelque chose se passe mal, elle te dit quoi faire. Les notifications peuvent s'afficher sans dire de quoi il s'agit."
       },
       "tictactoe": {
         "title": "TIC-TAC-TOE",
-        "desc1": "Le morpion à deux ou contre l'ordinateur, avec trois niveaux. En Difficile, l'ordinateur ne perd jamais.",
-        "desc2": "Garde les noms et le score, permet d’annuler le dernier coup et met en évidence la ligne gagnante."
+        "desc": "Le morpion à deux ou contre l'ordinateur, sur trois niveaux."
       },
       "timer": {
         "title": "Minuteur",
-        "desc": "Minuteur, chronomètre avec tours et horloge de plusieurs villes, sur une seule page. Sonne à la fin, passe en plein écran et a un mode sombre."
+        "desc": "Un minuteur, un chronomètre et une horloge mondiale sur la même page."
       },
       "weather": {
         "title": "Météo",
-        "desc": "Cherchez une ville et voyez la météo maintenant, les prochaines heures et les six prochains jours. Chaque jour s'ouvre avec la température et la pluie toutes les trois heures."
+        "desc": "Tu choisis une ville et tu vois la météo pour aujourd'hui et les six prochains jours."
       },
       "cafora": {
         "title": "cá fora.",
         "server": "Auto-hébergé",
-        "desc1": "Un guide culturel de Lisbonne : l'agenda de la semaine (concerts, expositions, théâtre, cinéma), plus de 1600 lieux sur la carte et un planificateur qui organise la journée avec horaires et trajets.",
-        "desc2": "Nuxt, Vue et Postgres sur son propre serveur (Hetzner, Docker, Caddy), avec connexion Google, e-mails, curation assistée par IA et tout le site en portugais et en anglais."
+        "desc1": "L'agenda culturel de Lisbonne, avec les concerts, expositions, pièces et films de la semaine, et plus de 1600 lieux sur la carte.",
+        "desc2": "Tu choisis ce que tu veux voir et le planificateur organise la journée, avec les horaires et le chemin d'un lieu à l'autre. Le site est en portugais et en anglais."
       },
       "temporeal": {
         "title": "Tempo Real",
-        "desc1": "Les transports de Lisbonne et de Porto en temps réel : carte des arrêts, prochains départs, tracé des lignes et position des véhicules en direct.",
-        "desc2": "Réunit sept opérateurs (Carris Metropolitana, Carris, Métro de Lisbonne, CP, Fertagus, Métro de Porto et STCP) et propose des trajets avec une correspondance. Application web installable, faite avec SvelteKit et MapLibre."
+        "desc1": "Quand passe le prochain bus, métro ou train à Lisbonne et à Porto, et où il se trouve en ce moment.",
+        "desc2": "On y trouve Carris Metropolitana, Carris, le Métro de Lisbonne, CP, Fertagus, le Métro de Porto et STCP. Il montre aussi comment aller d'un endroit à un autre et s'installe sur le téléphone comme une application."
       },
       "wrapped": {
         "title": "Recap",
-        "desc1": "Importez une conversation exportée de WhatsApp et obtenez le bilan de toute la conversation ou de chaque année : qui écrit le plus, à quelle heure, les emojis préférés et les prix du groupe.",
-        "desc2": "La conversation est lue dans le navigateur et n'est envoyée nulle part. Fonctionne avec les conversations à deux et les groupes, exportées depuis Android ou iPhone.",
-        "coming": "Bientôt disponible"
+        "desc1": "Tu exportes une conversation WhatsApp et tu vois qui écrit le plus, à quelle heure vous parlez et quels emojis vous utilisez. On peut voir toute la conversation ou année par année.",
+        "desc2": "Ça marche pour les conversations à deux et les groupes. Dans les groupes, il y a des prix, comme qui répond le plus vite ou qui écrit en pleine nuit."
       }
     },
     "contact": {

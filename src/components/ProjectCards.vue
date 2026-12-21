@@ -249,7 +249,7 @@ const projects = computed(() => [
     id: 'tic-tac-toe',
     logo: ticTacToeLogo,
     title: t('project.tictactoe.title'),
-    descriptions: [t('project.tictactoe.desc1'), t('project.tictactoe.desc2')],
+    descriptions: [t('project.tictactoe.desc')],
     tech: ['HTML', 'CSS', 'JavaScript'],
     liveUrl: 'https://helderzx.github.io/tic-tac-toe/',
     githubUrl: 'https://github.com/HelderZX/tic-tac-toe',
