@@ -156,9 +156,6 @@ import flappyLogo from '@/images/flappy-duck/logo.png'
 import fdScreen1 from '@/images/flappy-duck/screen1.jpeg'
 import fdScreen2 from '@/images/flappy-duck/screen2.jpeg'
 
-import juLogo from '@/images/ju-adventures/logo.png'
-import juScreen1 from '@/images/ju-adventures/screen1.jpeg'
-import juScreen2 from '@/images/ju-adventures/screen2.jpeg'
 
 import ticTacToeLogo from '@/images/tic-tac-toe/logo.svg'
 import ttScreen1 from '@/images/tic-tac-toe/screen1.jpeg'
@@ -190,7 +187,6 @@ import tempoRealCover from '@/images/covers/tempo-real.jpg'
 import tutubaroesCover from '@/images/covers/tutubaroes.jpg'
 import cicloCover from '@/images/covers/ciclo.jpg'
 import flappyCover from '@/images/covers/flappy-duck.jpg'
-import juCover from '@/images/covers/ju-adventures.jpg'
 import ticTacToeCover from '@/images/covers/tic-tac-toe.jpg'
 import timerCover from '@/images/covers/timer.jpg'
 import weatherCover from '@/images/covers/weather.jpg'
@@ -287,17 +283,6 @@ const projects = computed(() => [
     liveUrl: 'https://flappy-duck.helderzx.com/',
     githubUrl: 'https://github.com/HelderZX/flappy-duck',
     screens: screens(fdScreen1, fdScreen2),
-  },
-  {
-    id: 'ju-adventures',
-    cover: juCover,
-    logo: juLogo,
-    title: t('project.juadventures.title'),
-    descriptions: [t('project.juadventures.desc1'), t('project.juadventures.desc2')],
-    tech: ['GameMaker', 'JavaScript', 'Canvas'],
-    liveUrl: 'https://ju-adventures.helderzx.com/',
-    githubUrl: 'https://github.com/HelderZX/ju-adventures',
-    screens: screens(juScreen1, juScreen2),
   },
   {
     id: 'tic-tac-toe',
