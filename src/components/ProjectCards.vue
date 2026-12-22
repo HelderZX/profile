@@ -152,6 +152,10 @@ import cicloLogo from '@/images/ciclo/logo.png'
 import ciScreen1 from '@/images/ciclo/screen1.jpeg'
 import ciScreen2 from '@/images/ciclo/screen2.jpeg'
 
+import flappyLogo from '@/images/flappy-duck/logo.png'
+import fdScreen1 from '@/images/flappy-duck/screen1.jpeg'
+import fdScreen2 from '@/images/flappy-duck/screen2.jpeg'
+
 import ticTacToeLogo from '@/images/tic-tac-toe/logo.svg'
 import ttScreen1 from '@/images/tic-tac-toe/screen1.jpeg'
 import ttScreen2 from '@/images/tic-tac-toe/screen2.jpeg'
@@ -181,6 +185,7 @@ import wrappedCover from '@/images/covers/wrapped.jpg'
 import tempoRealCover from '@/images/covers/tempo-real.jpg'
 import tutubaroesCover from '@/images/covers/tutubaroes.jpg'
 import cicloCover from '@/images/covers/ciclo.jpg'
+import flappyCover from '@/images/covers/flappy-duck.jpg'
 import ticTacToeCover from '@/images/covers/tic-tac-toe.jpg'
 import timerCover from '@/images/covers/timer.jpg'
 import weatherCover from '@/images/covers/weather.jpg'
@@ -266,6 +271,17 @@ const projects = computed(() => [
     githubUrl: '',
     note: t('project.ciclo.soon'),
     screens: screens(ciScreen1, ciScreen2),
+  },
+  {
+    id: 'flappy-duck',
+    cover: flappyCover,
+    logo: flappyLogo,
+    title: t('project.flappyduck.title'),
+    descriptions: [t('project.flappyduck.desc1'), t('project.flappyduck.desc2')],
+    tech: ['GameMaker', 'JavaScript', 'Canvas', 'Android'],
+    liveUrl: 'https://helderzx.com/flappy-duck/',
+    githubUrl: 'https://github.com/HelderZX/flappy-duck',
+    screens: screens(fdScreen1, fdScreen2),
   },
   {
     id: 'tic-tac-toe',

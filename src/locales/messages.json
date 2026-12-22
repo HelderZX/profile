@@ -15,7 +15,11 @@
       "hello": "Olá,",
       "name": "Sou o Helder"
     },
-    "habilities": ["Programador full-stack", "Front-end", "Back-end"],
+    "habilities": [
+      "Programador full-stack",
+      "Front-end",
+      "Back-end"
+    ],
     "sections": {
       "technologies_subtitle": "Ferramentas e linguagens que utilizo no dia a dia",
       "technologies": "TECNOLOGIAS",
@@ -111,6 +115,11 @@
         "title": "Roleta da Procrastinação",
         "desc1": "Juntas o que andas a adiar e, uma vez por semana, a roleta escolhe o que vais fazer. Dá para usar sozinho, a dois ou com a casa toda.",
         "desc2": "Os desafios acumulam-se até alguém os dar por feitos, e o histórico mostra quem despachou o quê."
+      },
+      "flappyduck": {
+        "title": "Flappy Duck",
+        "desc1": "Um pato no lugar do pássaro: tocas para bater as asas e passas por entre os troncos, a fugir dos corvos.",
+        "desc2": "As moedas que apanhas dão para comprar patos novos. Começou em GameMaker e foi refeito para se jogar no browser e em Android."
       }
     },
     "contact": {
@@ -138,7 +147,11 @@
       "hello": "Hello,",
       "name": "I'm Helder"
     },
-    "habilities": ["Full-stack developer", "Front-end", "Back-end"],
+    "habilities": [
+      "Full-stack developer",
+      "Front-end",
+      "Back-end"
+    ],
     "sections": {
       "technologies_subtitle": "Tools and languages I use every day",
       "technologies": "TECHNOLOGIES",
@@ -234,6 +247,11 @@
         "title": "Roleta da Procrastinação",
         "desc1": "Gather the things you keep putting off and, once a week, the wheel picks what you'll do. Use it on your own, as a couple or with the whole house.",
         "desc2": "Challenges pile up until someone marks them done, and the history shows who got through what."
+      },
+      "flappyduck": {
+        "title": "Flappy Duck",
+        "desc1": "A duck takes the bird's place: tap to flap, slip between the tree trunks and stay clear of the crows.",
+        "desc2": "The coins you pick up buy new ducks. It started in GameMaker and was rebuilt to run in the browser and on Android."
       }
     },
     "contact": {
@@ -261,7 +279,11 @@
       "hello": "Bonjour,",
       "name": "Je suis Helder"
     },
-    "habilities": ["Développeur full-stack", "Front-end", "Back-end"],
+    "habilities": [
+      "Développeur full-stack",
+      "Front-end",
+      "Back-end"
+    ],
     "sections": {
       "technologies_subtitle": "Les outils et langages que j'utilise au quotidien",
       "technologies": "TECHNOLOGIES",
@@ -357,6 +379,11 @@
         "title": "Roleta da Procrastinação",
         "desc1": "Tu réunis ce que tu repousses sans cesse et, une fois par semaine, la roue choisit ce que tu vas faire. Seul, à deux ou avec toute la maison.",
         "desc2": "Les défis s'accumulent jusqu'à ce que quelqu'un les termine, et l'historique montre qui a fait quoi."
+      },
+      "flappyduck": {
+        "title": "Flappy Duck",
+        "desc1": "Un canard à la place de l'oiseau : touche l'écran pour battre des ailes, passe entre les troncs et évite les corbeaux.",
+        "desc2": "Les pièces ramassées servent à acheter de nouveaux canards. Né dans GameMaker, le jeu a été refait pour le navigateur et Android."
       }
     },
     "contact": {
