@@ -28,13 +28,6 @@ jobs:
       - run: npm ci
       - run: npm run build
 
-      # O jogo vive no seu repositório e publica-se em helderzx.com/flappy-duck
-      - uses: actions/checkout@v4
-        with:
-          repository: HelderZX/flappy-duck
-          path: flappy-duck
-      - run: cp -r flappy-duck/web dist/flappy-duck
-
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

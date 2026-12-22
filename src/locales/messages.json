@@ -120,6 +120,11 @@
         "title": "Flappy Duck",
         "desc1": "Um pato no lugar do pássaro: tocas para bater as asas e passas por entre os troncos, a fugir dos corvos.",
         "desc2": "As moedas que apanhas dão para comprar patos novos. Começou em GameMaker e foi refeito para se jogar no browser e em Android."
+      },
+      "juadventures": {
+        "title": "Julia's Adventures",
+        "desc1": "Um jogo de corrida em pixel art: a Julia corre, salta e nada pelo deserto, pelo oceano e pela floresta, a apanhar uvas e a fugir de pombos e peixes.",
+        "desc2": "O percurso é gerado a cada partida, e uma prova automática joga milhares deles para garantir que têm sempre passagem. Começou em GameMaker em 2024 e ficou terminado em 2026."
       }
     },
     "contact": {
@@ -252,6 +257,11 @@
         "title": "Flappy Duck",
         "desc1": "A duck takes the bird's place: tap to flap, slip between the tree trunks and stay clear of the crows.",
         "desc2": "The coins you pick up buy new ducks. It started in GameMaker and was rebuilt to run in the browser and on Android."
+      },
+      "juadventures": {
+        "title": "Julia's Adventures",
+        "desc1": "A pixel-art runner: Julia runs, jumps and swims through the desert, the ocean and the forest, picking grapes and dodging pigeons and fish.",
+        "desc2": "The course is generated on every run, and an automatic proof plays thousands of them to make sure there is always a way through. It started in GameMaker in 2024 and was finished in 2026."
       }
     },
     "contact": {
@@ -384,6 +394,11 @@
         "title": "Flappy Duck",
         "desc1": "Un canard à la place de l'oiseau : touche l'écran pour battre des ailes, passe entre les troncs et évite les corbeaux.",
         "desc2": "Les pièces ramassées servent à acheter de nouveaux canards. Né dans GameMaker, le jeu a été refait pour le navigateur et Android."
+      },
+      "juadventures": {
+        "title": "Julia's Adventures",
+        "desc1": "Un jeu de course en pixel art : Julia court, saute et nage à travers le désert, l'océan et la forêt, en ramassant des raisins et en évitant pigeons et poissons.",
+        "desc2": "Le parcours est généré à chaque partie, et une preuve automatique en joue des milliers pour garantir qu'il y a toujours un passage. Commencé dans GameMaker en 2024, terminé en 2026."
       }
     },
     "contact": {
