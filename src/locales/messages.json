@@ -119,7 +119,7 @@
       "flappyduck": {
         "title": "Flappy Duck",
         "desc1": "Um pato no lugar do pássaro: tocas para bater as asas e passas por entre os troncos, a fugir dos corvos.",
-        "desc2": "As moedas que apanhas dão para comprar patos novos. Começou em GameMaker e foi refeito para se jogar no browser e em Android."
+        "desc2": "As moedas que apanhas dão para comprar patos novos. É feito em GameMaker e joga-se no browser e em Android."
       }
     },
     "contact": {
@@ -251,7 +251,7 @@
       "flappyduck": {
         "title": "Flappy Duck",
         "desc1": "A duck takes the bird's place: tap to flap, slip between the tree trunks and stay clear of the crows.",
-        "desc2": "The coins you pick up buy new ducks. It started in GameMaker and was rebuilt to run in the browser and on Android."
+        "desc2": "The coins you pick up buy new ducks. It is built in GameMaker and runs in the browser and on Android."
       }
     },
     "contact": {
@@ -383,7 +383,7 @@
       "flappyduck": {
         "title": "Flappy Duck",
         "desc1": "Un canard à la place de l'oiseau : touche l'écran pour battre des ailes, passe entre les troncs et évite les corbeaux.",
-        "desc2": "Les pièces ramassées servent à acheter de nouveaux canards. Né dans GameMaker, le jeu a été refait pour le navigateur et Android."
+        "desc2": "Les pièces ramassées servent à acheter de nouveaux canards. Fait avec GameMaker, il se joue dans le navigateur et sur Android."
       }
     },
     "contact": {
